@@ -1,5 +1,5 @@
 {
-  "_comment": "Test counts measured by running each repository's own suite on a fresh clone of its live remote. The per-entry measured field records the date that suite was run: 2026-11-25 for the full sweep of 46 authored repositories, 2026-11-26 for the repositories created that day (gravion-hacker, pe-import-lens, winapi-sentinel, cookie-audit, gravion-bot, openapi-diff, sri-guard, subdangler, vocals, ai-model-fingerprint, memsafety-lab, osint-footprint-checker and winapi-surface-auditor) and for gravion-pets after its source changed, 2026-11-27 for redteamlabs, for the twelve repositories whose source or tests changed after the earlier sweep, and for the six repositories whose code changed after that pass (gravion-ai, rasgulla-ai, localshare, universal-hacker-kit, llm-redteam-kit and redteamlabs), and 2026-11-22 for xerj-ipv6-rate-limit-fix, which is measured against the upstream xerj-org/xerj corpus-hub tree it contributes to. Every clone is checked out with core.autocrlf=false so the bytes match CI's Linux checkout. The source string records the exact command used. These are the only test counts allowed to be published.",
+  "_comment": "Test counts measured by running each repository's own suite on a fresh clone of its live remote. The per-entry measured field records the date that suite was run: 2026-11-25 for the full sweep of 46 authored repositories, 2026-11-26 for the repositories created that day (gravion-hacker, pe-import-lens, winapi-sentinel, cookie-audit, gravion-bot, openapi-diff, sri-guard, subdangler, vocals, ai-model-fingerprint, memsafety-lab, osint-footprint-checker and winapi-surface-auditor) and for gravion-pets after its source changed, 2026-11-27 for redteamlabs, for the twelve repositories whose source or tests changed after the earlier sweep, and for the six repositories whose code changed after that pass (gravion-ai, rasgulla-ai, localshare, universal-hacker-kit, llm-redteam-kit and redteamlabs), and again on 2026-11-27 for gravion-ai after its upstream moved to live tip c8775d1e, and 2026-11-22 for xerj-ipv6-rate-limit-fix, which is measured against the upstream xerj-org/xerj corpus-hub tree it contributes to. Every clone is checked out with core.autocrlf=false so the bytes match CI's Linux checkout. The source string records the exact command used. These are the only test counts allowed to be published.",
   "measured": "2026-11-27",
   "Her--Him": {
     "tests": 438,
@@ -138,11 +138,11 @@
     "measured": "2026-11-25"
   },
   "gravion-ai": {
-    "tests": 1173,
-    "passed": 1168,
+    "tests": 1186,
+    "passed": 1181,
     "skipped": 5,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 1168 passed, 5 skipped, 0 failed (live tip e3435644)",
+    "source": "pytest -q --tb=no -p no:cacheprovider on a fresh clone: 1181 passed, 5 skipped, 0 failed, 1186 collected (live tip c8775d1e)",
     "measured": "2026-11-27"
   },
   "gravion-bot": {

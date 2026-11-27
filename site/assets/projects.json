@@ -122,8 +122,8 @@
         "sdk"
       ],
       "url": "https://github.com/gravion-ux/gravion-ai",
-      "testCount": 1173,
-      "testSource": "pytest --junitxml on a fresh clone: 1168 passed, 5 skipped, 0 failed (live tip e3435644)",
+      "testCount": 1186,
+      "testSource": "pytest -q --tb=no -p no:cacheprovider on a fresh clone: 1181 passed, 5 skipped, 0 failed, 1186 collected (live tip c8775d1e)",
       "featured": true
     },
     {
