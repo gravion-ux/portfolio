@@ -15,7 +15,7 @@ assessment, and authorized penetration testing. Experienced in identifying real-
 OWASP Top 10 issues including IDOR, XSS, and authentication flaws. Strong
 security-first mindset with the ability to collaborate with developers and provide
 actionable remediation guidance. Also builds and maintains dependency-light
-open-source tooling in Node.js and Python — 60 published projects, 60
+open-source tooling in Node.js and Python — 63 published projects, 63
 of them MIT licensed — and contributes fixes upstream to the projects I use.
 
 ---
@@ -116,7 +116,7 @@ of them MIT licensed — and contributes fixes upstream to the projects I use.
 
 ## Support my open-source work
 
-60 of the 60 published projects are MIT licensed and free to use. Sponsorship keeps
+63 of the 63 published projects are MIT licensed and free to use. Sponsorship keeps
 them maintained: issue triage, test runs, dependency review, and the next
 release. It buys time on the parts nobody sees, not features for one company.
 

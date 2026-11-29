@@ -23,7 +23,7 @@ and **OWASP API Top 10**: finding authorization flaws (BOLA and IDOR),
 authentication and session-handling weaknesses, injection, and unsafe business logic,
 then writing reports that engineers can act on.
 
-Alongside that, I build and maintain **open-source tooling** — 61 published
+Alongside that, I build and maintain **open-source tooling** — 63 published
 projects, all of them MIT licensed — covering vulnerability triage, detection-rule
 conformance, engagement evidence, and auditing for the AI systems that ship beside
 modern applications. I contribute bug fixes upstream to the projects I use.
@@ -182,7 +182,7 @@ Sponsors — eight monthly from $5, and six one-time from $25.
 🔗 [Sponsor on GitHub](https://github.com/sponsors/gravion-ux)
 
 The tools stay free and free of telemetry whether or not anyone sponsors them.
-All 61 published projects carry the MIT licence.
+All 63 published projects carry the MIT licence.
 
 ---
 
@@ -217,4 +217,17 @@ MIT. See [LICENSE](LICENSE).
 ## Games
 
 Free HTML5 games on itch.io: [Neon Reflex Arena](https://gravion-ux.itch.io/neon-reflex-arena) · [Mind Maze](https://gravion-ux.itch.io/mind-maze) · [Gravity Orbit](https://gravion-ux.itch.io/gravity-orbit) · [Color Cascade](https://gravion-ux.itch.io/color-cascade) · [Shield Breaker](https://gravion-ux.itch.io/shield-breaker) · [Rhythm Runes](https://gravion-ux.itch.io/rhythm-runes)
+
+## Bug bounty
+
+Public researcher profiles, with the figures the platforms themselves displayed on the date they
+were read - leaderboards move every day, so each one is published with its date:
+
+- [Patchstack](https://patchstack.com/database/researchers/66967096-f18e-4c17-8a48-a739fb8c9c14) — rank #159 with 3.71 XP on 28 Nov 2026, and one report on the public researcher profile.
+- [HackerOne](https://hackerone.com/gravion-ux) — researcher profile under the `gravion-ux` handle.
+- [Intigriti](https://app.intigriti.com/profile/bugbountypkt143) — researcher profile under the `bugbountypkt143` handle, with one submission on the public profile.
+- [YesWeHack](https://yeswehack.com/hunters/bugbountypkt143) — hunter rank 9273 with 99 points and 7 reports on 27 Nov 2026.
+
+The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its 1.19.9 changelog for a security fix released on 27 Nov 2026.
+
 
