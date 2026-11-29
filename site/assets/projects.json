@@ -126,8 +126,8 @@
         "sdk"
       ],
       "url": "https://github.com/gravion-ux/gravion-ai",
-      "testCount": 1186,
-      "testSource": "pytest -q --tb=no -p no:cacheprovider on a fresh clone: 1181 passed, 5 skipped, 0 failed, 1186 collected (live tip c8775d1e)",
+      "testCount": 1887,
+      "testSource": "pytest -p no:cacheprovider --junitxml on a fresh clone of live tip 04cb8e95: 1882 passed, 5 skipped, 0 failed, 1887 collected",
       "featured": true
     },
     {
@@ -943,8 +943,8 @@
         "security-gateway"
       ],
       "url": "https://github.com/gravion-ux/apishield",
-      "testCount": 59,
-      "testSource": "pytest --junitxml on a fresh clone: 59 passed, 0 skipped",
+      "testCount": 66,
+      "testSource": "python -m pytest -q on a fresh clone of live tip 83e1140d: 66 passed, 0 skipped, 0 failed",
       "featured": false
     },
     {
@@ -1023,7 +1023,7 @@
       "name": "gravion-hunter",
       "description": "Autonomous bug bounty agent framework — scope-locked hunting, a hard 7-question validation gate, dedupe-in-the-loop, and a validity brake on autopilot submission.",
       "language": "Python",
-      "stars": 4,
+      "stars": 5,
       "category": "red-team",
       "categoryLabel": "Red-team and detection engineering",
       "topics": [

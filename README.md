@@ -35,8 +35,8 @@ modern applications. I contribute bug fixes upstream to the projects I use.
 | Claim | Value | Source |
 | --- | --- | --- |
 | Authored open-source projects | 63 | The 72 public repositories minus this profile repository, this website repository, and seven forks of other maintainers' projects |
-| Test cases across 63 projects | 5,307 collected, 5,295 passing, 12 skipped, 0 failing (22–29 Nov sweep) | Each repository's own suite, run on a fresh clone between 2026-11-22 and 2026-11-29; all 63 repositories ship a suite |
-| The five flagship builds | 1,186 + 90 + 46 + 58 + 38 = 1,418 tests | `gravion-ai`, `wp-cve-hunter`, `llm-redteam-kit`, `mcp-shield`, `jwt-auditor` |
+| Test cases across 63 projects | 6,015 collected, 6,003 passing, 12 skipped, 0 failing (22–29 Nov sweep) | Each repository's own suite, run on a fresh clone between 2026-11-22 and 2026-11-29; all 63 repositories ship a suite |
+| The five flagship builds | 1,887 + 90 + 46 + 58 + 38 = 2,119 tests | `gravion-ai`, `wp-cve-hunter`, `llm-redteam-kit`, `mcp-shield`, `jwt-auditor` |
 | MIT licensed | 63 of 63 | GitHub licence detection plus a byte-for-byte comparison with the canonical MIT text on every project repository, re-checked 2026-11-28; `security-research` and `gravion-bot` received MIT licences on 2026-11-27 |
 | Repositories with a CI workflow | 63 of 63 | The `.github/workflows` directory of each repository |
 | Repositories whose own test suite runs in CI | 63 of 63 | Every workflow file audited on 2026-11-28 — each runs that repository's own suite on `push` and `pull_request` |
@@ -63,7 +63,7 @@ API by `tools/refresh_projects.py`, and the test counts come from
 | [fixqueue](https://github.com/gravion-ux/fixqueue) | Merge SARIF, Trivy, Grype and OSV scanner output into one deduplicated, EPSS and KEV prioritized fix queue. | 157 tests |
 | [opsledger](https://github.com/gravion-ux/opsledger) | Tamper-evident evidence ledger for red-team engagements: hash-chained events and a signed manifest. | 137 tests |
 | [secret-sniper](https://github.com/gravion-ux/secret-sniper) | Leaked credential detection with live verification. | 69 checks |
-| [apishield](https://github.com/gravion-ux/apishield) | Zero-dependency API security gateway: a monitor and enforce reverse proxy that catches BOLA/IDOR ownership flaws, JWT weaknesses and response data exposure before they ship. | 59 tests |
+| [apishield](https://github.com/gravion-ux/apishield) | Zero-dependency API security gateway: a monitor and enforce reverse proxy that catches BOLA/IDOR ownership flaws, JWT weaknesses and response data exposure before they ship. | 66 tests |
 | [gravion-revkit](https://github.com/gravion-ux/gravion-revkit) | Read-only triage for PE, ELF, Mach-O, APK, DEX, JavaScript, HAR and PCAP artifacts, turned into one deterministic evidence-linked case file with severity, confidence and offsets. | 34 tests |
 | [violet-trace](https://github.com/gravion-ux/violet-trace) | A safe purple-team validation harness for defensive telemetry and detection-rule tests. | 34 tests |
 | [accessweave](https://github.com/gravion-ux/accessweave) | Offline identity-relationship and directory-permission review from explicitly exported inventory data. | 33 tests |
@@ -83,7 +83,7 @@ API by `tools/refresh_projects.py`, and the test counts come from
 
 | Project | What it does | Tests |
 | --- | --- | --- |
-| [gravion-ai](https://github.com/gravion-ux/gravion-ai) | Gravion AI: a modular AI platform framework — many AI types, four tiers, one module system, with a cryptographic licensing and entitlement layer for commercial deployments. | 1186 tests |
+| [gravion-ai](https://github.com/gravion-ux/gravion-ai) | Gravion AI: a modular AI platform framework — many AI types, four tiers, one module system, with a cryptographic licensing and entitlement layer for commercial deployments. | 1887 tests |
 | [preference-data-doctor](https://github.com/gravion-ux/preference-data-doctor) | Diagnoses and repairs preference datasets: duplicates, contradictions, class imbalance, format drift, leaked secrets. | 147 tests |
 | [gravion-harness](https://github.com/gravion-ux/gravion-harness) | A scoped, auditable security-testing harness with a hash-chained audit log. | 142 tests |
 | [skill-supply-chain-auditor](https://github.com/gravion-ux/skill-supply-chain-auditor) | Audits agent skill packages for prompt injection, unsafe shell, obfuscated payloads, embedded secrets, unpinned dependencies. | 125 tests |

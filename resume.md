@@ -51,7 +51,7 @@ of them MIT licensed — and contributes fixes upstream to the projects I use.
 - Identified and responsibly disclosed vulnerabilities
 - Provided detailed reports with impact and remediation
 - Built and published 63 security and developer tools — 63 MIT licensed —
-  with 5,307 measured tests across 63 repositories
+  with 6,015 measured tests across 63 repositories
 - Fixed the Corpus Hub IPv6 rate limiter upstream in xerj-org/xerj
 
 ---
