@@ -230,4 +230,14 @@ were read - leaderboards move every day, so each one is published with its date:
 
 The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its 1.19.9 changelog for a security fix released on 27 Nov 2026.
 
+## Evidence
+
+Reproducible proofs behind the four practice areas above — each one is a
+runnable artifact with tests in CI, not a claim:
+
+- **Web & API Security** — [APIShield OWASP API Top 10 case study](https://github.com/gravion-ux/apishield/blob/main/docs/owasp-api-case-study.md): BOLA/IDOR, broken authentication, data-exposure and misconfiguration signals from the attack-replay demo.
+- **Offensive Security** — [responsible-disclosure case studies](https://github.com/gravion-ux/security-research): lab-verified WordPress findings, including the Booking Activities 1.19.9 credited fix and two WebToffee-confirmed findings.
+- **AI & Agent Security** — [llm-redteam-kit benchmark](https://github.com/gravion-ux/llm-redteam-kit/blob/main/docs/benchmark.md): measured 26-probe offline run (57.7% pass rate), re-verified by a regression test.
+- **Engineering** — [rulebench coverage example](https://github.com/gravion-ux/rulebench/blob/main/docs/coverage-example.md): measured ATT&CK coverage of 3/4 techniques (75.0%) from the Sigma conformance harness.
+
 
