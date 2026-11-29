@@ -26,6 +26,7 @@ SECTIONS = [
     ("Red-team and detection engineering", ["red-team"]),
     ("AI and agent security", ["ai-security"]),
     ("Assessment, automation and platform", ["platform"]),
+    ("Mobile security lab", ["mobile-security"]),
     ("Upstream contribution and other", ["contribution", "other"]),
 ]
 

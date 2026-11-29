@@ -93,6 +93,9 @@ CATEGORY = {
     "osint-footprint-checker": "platform",
     "winapi-surface-auditor": "red-team",
     "redteamlabs": "red-team",
+    "android-emulator-lab": "mobile-security",
+    "gravion-blindshield": "platform",
+    "gravion-revkit": "red-team",
 }
 
 CATEGORY_LABEL = {
@@ -100,6 +103,7 @@ CATEGORY_LABEL = {
     "ai-security": "AI and agent security",
     "platform": "Assessment, automation and platform",
     "contribution": "Upstream contribution",
+    "mobile-security": "Mobile security lab",
     "other": "Other",
 }
 
@@ -194,7 +198,8 @@ def build():
         "featured": FEATURED,
         "categories": [
             {"id": key, "label": CATEGORY_LABEL[key]}
-            for key in ("red-team", "ai-security", "platform", "contribution", "other")
+            for key in ("red-team", "ai-security", "platform", "contribution",
+                        "mobile-security", "other")
         ],
         "projects": projects,
     }

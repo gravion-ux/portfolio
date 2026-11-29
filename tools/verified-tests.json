@@ -1,6 +1,6 @@
 {
-  "_comment": "Test counts measured by running each repository's own suite on a fresh clone of its live remote. The per-entry measured field records the date that suite was run: 2026-11-25 for the full sweep of 46 authored repositories, 2026-11-26 for the repositories created that day (gravion-hacker, pe-import-lens, winapi-sentinel, cookie-audit, gravion-bot, openapi-diff, sri-guard, subdangler, vocals, ai-model-fingerprint, memsafety-lab, osint-footprint-checker and winapi-surface-auditor) and for gravion-pets after its source changed, 2026-11-27 for redteamlabs, for the twelve repositories whose source or tests changed after the earlier sweep, and for the six repositories whose code changed after that pass (gravion-ai, rasgulla-ai, localshare, universal-hacker-kit, llm-redteam-kit and redteamlabs), and again on 2026-11-27 for gravion-ai after its upstream moved to live tip c8775d1e, and 2026-11-22 for xerj-ipv6-rate-limit-fix, which is measured against the upstream xerj-org/xerj corpus-hub tree it contributes to. Every clone is checked out with core.autocrlf=false so the bytes match CI's Linux checkout. The source string records the exact command used. These are the only test counts allowed to be published.",
-  "measured": "2026-11-27",
+  "_comment": "Test counts measured by running each repository's own suite on a fresh clone of its live remote. The per-entry measured field records the date that suite was run: 2026-11-25 for the full sweep of 46 authored repositories, 2026-11-26 for the repositories created that day (gravion-hacker, pe-import-lens, winapi-sentinel, cookie-audit, gravion-bot, openapi-diff, sri-guard, subdangler, vocals, ai-model-fingerprint, memsafety-lab, osint-footprint-checker and winapi-surface-auditor) and for gravion-pets after its source changed, 2026-11-27 for redteamlabs, for the twelve repositories whose source or tests changed after the earlier sweep, and for the six repositories whose code changed after that pass (gravion-ai, rasgulla-ai, localshare, universal-hacker-kit, llm-redteam-kit and redteamlabs), and again on 2026-11-27 for gravion-ai after its upstream moved to live tip c8775d1e, and 2026-11-22 for xerj-ipv6-rate-limit-fix, which is measured against the upstream xerj-org/xerj corpus-hub tree it contributes to. Every clone is checked out with core.autocrlf=false so the bytes match CI's Linux checkout. The source string records the exact command used. , and on 2026-11-28 for android-emulator-lab, gravion-blindshield and gravion-revkit: the first is measured from its own green CI run 46050221222 at live tip ebc8cbe3 (13 passed, 10 subtests passed, 23 collected) because the local Windows checkout cannot run its bash-and-python3 scripts, and the other two from unittest runs on fresh clones of live tips 85d472cc and 810af5a, both with green CI at the same commit. These are the only test counts allowed to be published.",
+  "measured": "2026-11-28",
   "Her--Him": {
     "tests": 438,
     "passed": 438,
@@ -56,6 +56,14 @@
     "failed": 0,
     "source": "pytest --junitxml on a fresh clone: 5 passed, 0 skipped, 0 failed (live tip fcae7be9)",
     "measured": "2026-11-26"
+  },
+  "android-emulator-lab": {
+    "tests": 23,
+    "passed": 23,
+    "skipped": 0,
+    "failed": 0,
+    "source": "python3 -m pytest tests/ -q in the repository's own CI run 46050221222 at live tip ebc8cbe3: 13 passed, 10 subtests passed (23 collected), 0 skipped, 0 failed",
+    "measured": "2026-11-28"
   },
   "api-security-testing": {
     "tests": 19,
@@ -145,6 +153,14 @@
     "source": "pytest -q --tb=no -p no:cacheprovider on a fresh clone: 1181 passed, 5 skipped, 0 failed, 1186 collected (live tip c8775d1e)",
     "measured": "2026-11-27"
   },
+  "gravion-blindshield": {
+    "tests": 18,
+    "passed": 18,
+    "skipped": 0,
+    "failed": 0,
+    "source": "python -m unittest discover -s tests on a fresh clone of live tip 85d472cc: 18 passed, 0 skipped, 0 failed; CI run 46164717922 green at the same commit",
+    "measured": "2026-11-28"
+  },
   "gravion-bot": {
     "tests": 8,
     "passed": 8,
@@ -184,6 +200,14 @@
     "failed": 0,
     "source": "pytest --junitxml on a fresh clone: 69 passed, 0 skipped, 0 failed; node --test web/tests/web.test.mjs: 7 passed, 0 skipped, 0 failed (live tip d19da9e5)",
     "measured": "2026-11-26"
+  },
+  "gravion-revkit": {
+    "tests": 34,
+    "passed": 34,
+    "skipped": 0,
+    "failed": 0,
+    "source": "python -m unittest discover -s tests on a fresh clone of live tip 810af5a: 34 passed, 0 skipped, 0 failed; CI run green at the same commit",
+    "measured": "2026-11-28"
   },
   "gravion-trainner": {
     "tests": 45,
