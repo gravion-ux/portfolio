@@ -210,3 +210,9 @@ MIT. See [LICENSE](LICENSE).
 
 Free HTML5 games on itch.io: [Neon Reflex Arena](https://gravion-ux.itch.io/neon-reflex-arena) · [Mind Maze](https://gravion-ux.itch.io/mind-maze) · [Gravity Orbit](https://gravion-ux.itch.io/gravity-orbit) · [Color Cascade](https://gravion-ux.itch.io/color-cascade) · [Shield Breaker](https://gravion-ux.itch.io/shield-breaker) · [Rhythm Runes](https://gravion-ux.itch.io/rhythm-runes)
 
+Games are also on Newgrounds (Shield Runner published), with more titles in review on GameMonetize and Y8.
+
+## Bug bounty
+
+Patchstack: 1 validated report (myCred), lab-verified before filing. Booking Activities fixed a reported issue in version 1.19.9 with changelog credit to Priyanshu Kumar Thakur. Also active on HackerOne, Bugcrowd, YesWeHack, Intigriti, Wordfence and Open Bug Bounty.
+
