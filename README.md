@@ -224,6 +224,7 @@ Public researcher profiles, with the figures the platforms themselves displayed 
 were read - leaderboards move every day, so each one is published with its date:
 
 - [Patchstack](https://patchstack.com/database/researchers/66967096-f18e-4c17-8a48-a739fb8c9c14) — rank #159 with 3.71 XP on 28 Nov 2026, and one report on the public researcher profile.
+- [Events Manager Security Hunt](https://wp-events-plugin.com/security/) — rank #13 with 2 points and 1 confirmed Medium finding on 30 Nov 2026; earned 3 months of Events Manager Pro license time.
 - [HackerOne](https://hackerone.com/gravion-ux) — researcher profile under the `gravion-ux` handle.
 - [Intigriti](https://app.intigriti.com/profile/bugbountypkt143) — researcher profile under the `bugbountypkt143` handle, with one submission on the public profile.
 - [YesWeHack](https://yeswehack.com/hunters/bugbountypkt143) — hunter rank 9273 with 99 points and 7 reports on 27 Nov 2026.
