@@ -35,7 +35,7 @@ modern applications. I contribute bug fixes upstream to the projects I use.
 | Claim | Value | Source |
 | --- | --- | --- |
 | Authored open-source projects | 63 | The 72 public repositories minus this profile repository, this website repository, and seven forks of other maintainers' projects |
-| Test cases across 63 projects | 6,015 collected, 6,003 passing, 12 skipped, 0 failing (22–29 Nov sweep) | Each repository's own suite, run on a fresh clone between 2026-11-22 and 2026-11-29; all 63 repositories ship a suite |
+| Test cases across 63 projects | 7,391 passing, 0 failing (CI-measured 6 Dec 2026) | Each repository's latest successful CI run on its default branch, parsed from CI logs on 2026-12-06; all 63 repositories ship a suite |
 | The five flagship builds | 1,887 + 90 + 46 + 58 + 38 = 2,119 tests | `gravion-ai`, `wp-cve-hunter`, `llm-redteam-kit`, `mcp-shield`, `jwt-auditor` |
 | MIT licensed | 63 of 63 | GitHub licence detection plus a byte-for-byte comparison with the canonical MIT text on every project repository, re-checked 2026-11-28; `security-research` and `gravion-bot` received MIT licences on 2026-11-27 |
 | Repositories with a CI workflow | 63 of 63 | The `.github/workflows` directory of each repository |
