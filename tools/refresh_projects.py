@@ -1,9 +1,9 @@
 """Regenerate site/assets/projects.json from the live GitHub API.
 
 Star counts, languages, topics and URLs come from a live API call. Test counts
-come from tools/verified-tests.json, which records the counts measured by
-actually running each repository's own suite, together with the date and the
-command used. Descriptions come from tools/project-descriptions.json, the one
+come from tools/verified-tests.json, which records the passing-test count from
+each repository's latest successful CI run on its default branch, parsed from
+the CI log, together with the measurement date. Descriptions come from tools/project-descriptions.json, the one
 canonical description per project that every published surface uses. Nothing
 here is estimated.
 

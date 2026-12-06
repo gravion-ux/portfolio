@@ -1,85 +1,75 @@
 {
-  "_comment": "Test counts measured by running each repository's own suite on a fresh clone of its live remote. The per-entry measured field records the date that suite was run: 2026-11-25 for the full sweep of 46 authored repositories, 2026-11-26 for the repositories created that day (gravion-hacker, pe-import-lens, winapi-sentinel, cookie-audit, gravion-bot, openapi-diff, sri-guard, subdangler, vocals, ai-model-fingerprint, memsafety-lab, osint-footprint-checker and winapi-surface-auditor) and for gravion-pets after its source changed, 2026-11-27 for redteamlabs, for the twelve repositories whose source or tests changed after the earlier sweep, and for the six repositories whose code changed after that pass (gravion-ai, rasgulla-ai, localshare, universal-hacker-kit, llm-redteam-kit and redteamlabs), and again on 2026-11-27 for gravion-ai after its upstream moved to live tip c8775d1e, and 2026-11-22 for xerj-ipv6-rate-limit-fix, which is measured against the upstream xerj-org/xerj corpus-hub tree it contributes to. Every clone is checked out with core.autocrlf=false so the bytes match CI's Linux checkout. The source string records the exact command used. , and on 2026-11-28 for android-emulator-lab, gravion-blindshield and gravion-revkit: the first is measured from its own green CI run 46050221222 at live tip ebc8cbe3 (13 passed, 10 subtests passed, 23 collected) because the local Windows checkout cannot run its bash-and-python3 scripts, and the other two from unittest runs on fresh clones of live tips 85d472cc and 810af5a, both with green CI at the same commit. , and again on 2026-11-29 for gravion-ai and apishield, whose live code moved: gravion-ai was measured on a checkout of its live tip 04cb8e95 and apishield on a fresh clone of live tip 83e1140d, both with green CI at the same commit. These are the only test counts allowed to be published.",
-  "measured": "2026-11-29",
+  "_comment": "Test counts are the passing-test counts from each repository's latest successful CI run on its default branch, parsed from the CI log on 2026-12-06 (pytest, Jest, or Node test summaries). Two repositories whose CI logs carry no parseable summary (catalog-forge, redteamlabs) keep their previously verified counts from the fresh-clone sweep; their entries keep the original source and measured date. Totals across the 63 authored projects: 7,391 passing, 0 failing.",
+  "measured": "2026-12-06",
   "Her--Him": {
-    "tests": 438,
-    "passed": 438,
-    "skipped": 0,
+    "tests": 439,
+    "passed": 439,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 438 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 439 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "TRISHUL": {
-    "tests": 335,
-    "passed": 335,
-    "skipped": 0,
+    "tests": 341,
+    "passed": 341,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 335 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 341 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "accessweave": {
-    "tests": 33,
-    "passed": 33,
-    "skipped": 0,
+    "tests": 35,
+    "passed": 35,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 33 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 35 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "aegis": {
     "tests": 315,
-    "passed": 314,
-    "skipped": 1,
+    "passed": 315,
     "failed": 0,
-    "source": "node --test test/states.test.js test/task.test.js test/storage.test.js test/audit.test.js test/redact.test.js test/agent.test.js test/memory.test.js test/cli.test.js test/memory2.test.js test/providers.test.js test/tools.test.js test/usage.test.js test/orchestrator.test.js test/recovery.test.js test/phase1-compat.test.js test/regressions.test.js test/security-hardening.test.js test/adversarial.test.js test/phase22-regressions.test.js test/phase22-aliasing-regressions.test.js test/chief.test.js: 314 passed, 1 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 315 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "agent-browser": {
     "tests": 43,
     "passed": 43,
-    "skipped": 0,
     "failed": 0,
-    "source": "node --test ./test/*.test.js: 43 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 43 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "agent-skills": {
-    "tests": 48,
-    "passed": 48,
-    "skipped": 0,
+    "tests": 49,
+    "passed": 49,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 48 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 49 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "ai-model-fingerprint": {
-    "tests": 5,
-    "passed": 5,
-    "skipped": 0,
+    "tests": 10,
+    "passed": 10,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 5 passed, 0 skipped, 0 failed (live tip fcae7be9)",
-    "measured": "2026-11-26"
+    "source": "latest successful CI run on the default branch: 10 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "android-emulator-lab": {
-    "tests": 23,
-    "passed": 23,
-    "skipped": 0,
+    "tests": 14,
+    "passed": 14,
     "failed": 0,
-    "source": "python3 -m pytest tests/ -q in the repository's own CI run 46050221222 at live tip ebc8cbe3: 13 passed, 10 subtests passed (23 collected), 0 skipped, 0 failed",
-    "measured": "2026-11-28"
+    "source": "latest successful CI run on the default branch: 14 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "api-security-testing": {
-    "tests": 19,
-    "passed": 19,
-    "skipped": 0,
+    "tests": 20,
+    "passed": 20,
     "failed": 0,
-    "source": "node --test test/bola.test.js: 4 passed, 0 skipped, 0 failed; node --test test/cli.test.js: 6 passed, 0 skipped, 0 failed; node --test test/rate-limit.test.js: 3 passed, 0 skipped, 0 failed; node --test test/server.test.js: 6 passed, 0 skipped, 0 failed (live tip 61405228)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 20 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "apishield": {
-    "tests": 66,
-    "passed": 66,
-    "skipped": 0,
+    "tests": 68,
+    "passed": 68,
     "failed": 0,
-    "source": "python -m pytest -q on a fresh clone of live tip 83e1140d: 66 passed, 0 skipped, 0 failed",
-    "measured": "2026-11-29"
+    "source": "latest successful CI run on the default branch: 68 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "catalog-forge": {
     "tests": 156,
@@ -90,268 +80,236 @@
     "measured": "2026-11-25"
   },
   "chatsphere": {
-    "tests": 31,
-    "passed": 31,
-    "skipped": 0,
+    "tests": 25,
+    "passed": 25,
     "failed": 0,
-    "source": "npm --prefix server test: 24 passed, 0 skipped, 0 failed; npm --prefix client test: 7 passed, 0 skipped, 0 failed (live tip 1c9fca81)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 25 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "cipherbench": {
-    "tests": 29,
-    "passed": 29,
-    "skipped": 0,
+    "tests": 30,
+    "passed": 30,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 29 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 30 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "context-bridge": {
-    "tests": 66,
-    "passed": 66,
-    "skipped": 0,
+    "tests": 67,
+    "passed": 67,
     "failed": 0,
-    "source": "node --test : 66 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 67 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "cookie-audit": {
-    "tests": 34,
-    "passed": 34,
-    "skipped": 0,
+    "tests": 39,
+    "passed": 39,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 34 passed, 0 skipped, 0 failed (live tip b9980489)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 39 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "expensemate": {
-    "tests": 32,
-    "passed": 32,
-    "skipped": 0,
+    "tests": 37,
+    "passed": 37,
     "failed": 0,
-    "source": "npm test (jest): 32 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 37 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "fixqueue": {
-    "tests": 157,
-    "passed": 157,
-    "skipped": 0,
+    "tests": 159,
+    "passed": 159,
     "failed": 0,
-    "source": "node --test test/normalize.test.js test/dedupe.test.js test/enrich.test.js test/score.test.js test/report.test.js test/suppress.test.js test/cache.test.js test/feeds.test.js test/cli.test.js: 157 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 159 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "fuzzharbor": {
-    "tests": 21,
-    "passed": 19,
-    "skipped": 2,
+    "tests": 22,
+    "passed": 22,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 19 passed, 2 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 22 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-ai": {
-    "tests": 1887,
-    "passed": 1882,
-    "skipped": 5,
+    "tests": 2702,
+    "passed": 2702,
+    "skipped": 4,
     "failed": 0,
-    "source": "pytest -p no:cacheprovider --junitxml on a fresh clone of live tip 04cb8e95: 1882 passed, 5 skipped, 0 failed, 1887 collected",
-    "measured": "2026-11-29"
+    "source": "latest successful CI run on the default branch: 2702 tests passing, 4 skipped, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-blindshield": {
     "tests": 18,
     "passed": 18,
-    "skipped": 0,
     "failed": 0,
-    "source": "python -m unittest discover -s tests on a fresh clone of live tip 85d472cc: 18 passed, 0 skipped, 0 failed; CI run 46164717922 green at the same commit",
-    "measured": "2026-11-28"
+    "source": "latest successful CI run on the default branch: 18 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-bot": {
     "tests": 8,
     "passed": 8,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 8 passed, 0 skipped, 0 failed (live tip a20c0a6b)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 8 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-hacker": {
-    "tests": 45,
-    "passed": 45,
-    "skipped": 0,
+    "tests": 304,
+    "passed": 304,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 35 passed, 0 skipped, 0 failed; node --test web/tests/web.test.mjs: 10 passed, 0 skipped, 0 failed (live tip 3823c3d0)",
-    "measured": "2026-11-26"
+    "source": "latest successful CI run on the default branch: 304 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-harness": {
-    "tests": 142,
-    "passed": 142,
-    "skipped": 0,
+    "tests": 143,
+    "passed": 143,
     "failed": 0,
-    "source": "node --test : 142 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 143 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-hunter": {
-    "tests": 26,
-    "passed": 26,
-    "skipped": 0,
+    "tests": 27,
+    "passed": 27,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 26 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 27 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-pets": {
-    "tests": 76,
-    "passed": 76,
-    "skipped": 0,
+    "tests": 71,
+    "passed": 71,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 69 passed, 0 skipped, 0 failed; node --test web/tests/web.test.mjs: 7 passed, 0 skipped, 0 failed (live tip d19da9e5)",
-    "measured": "2026-11-26"
+    "source": "latest successful CI run on the default branch: 71 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-revkit": {
     "tests": 34,
     "passed": 34,
-    "skipped": 0,
     "failed": 0,
-    "source": "python -m unittest discover -s tests on a fresh clone of live tip 810af5a: 34 passed, 0 skipped, 0 failed; CI run green at the same commit",
-    "measured": "2026-11-28"
+    "source": "latest successful CI run on the default branch: 34 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "gravion-trainner": {
-    "tests": 45,
-    "passed": 45,
-    "skipped": 0,
+    "tests": 330,
+    "passed": 330,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 45 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 330 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "iamosiac": {
-    "tests": 61,
-    "passed": 61,
-    "skipped": 0,
+    "tests": 62,
+    "passed": 62,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 61 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 62 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "jwt-auditor": {
     "tests": 38,
     "passed": 38,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 38 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 38 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "llm-redteam-kit": {
-    "tests": 46,
-    "passed": 46,
-    "skipped": 0,
+    "tests": 48,
+    "passed": 48,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 46 passed, 0 skipped, 0 failed (live tip 8f669860)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 48 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "llm-security-bot": {
-    "tests": 20,
-    "passed": 20,
-    "skipped": 0,
+    "tests": 21,
+    "passed": 21,
     "failed": 0,
-    "source": "node --test test/detectors.test.js test/scanner.test.js test/cli.test.js: 20 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 21 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "local-slm-eval-kit": {
-    "tests": 108,
-    "passed": 108,
-    "skipped": 0,
+    "tests": 109,
+    "passed": 109,
     "failed": 0,
-    "source": "node --test test/adapter.test.js test/cli.test.js test/metrics.test.js test/redact.test.js test/report.test.js test/runner.test.js test/tasks.test.js: 108 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 109 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "localshare": {
-    "tests": 60,
-    "passed": 58,
-    "skipped": 2,
+    "tests": 56,
+    "passed": 56,
     "failed": 0,
-    "source": "node --test demo-web/test-server.test.js: 5 passed, 0 skipped, 0 failed; node --test test/args.test.js: 25 passed, 0 skipped, 0 failed; node --test test/cli.integration.test.js: 0 passed, 2 skipped, 0 failed; node --test test/cli.test.js: 13 passed, 0 skipped, 0 failed; node --test test/health.test.js: 5 passed, 0 skipped, 0 failed; node --test test/reconnect.test.js: 10 passed, 0 skipped, 0 failed (live tip 3d6f8a57)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 56 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "mcp-shield": {
     "tests": 58,
     "passed": 58,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 58 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 58 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "memorytrust": {
-    "tests": 112,
-    "passed": 112,
-    "skipped": 0,
+    "tests": 113,
+    "passed": 113,
     "failed": 0,
-    "source": "node --test test/cli.test.js test/findings.test.js test/loader.test.js test/redact.test.js test/report.test.js test/rules.test.js test/scanner.test.js test/schema.test.js: 112 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 113 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "memsafety-lab": {
-    "tests": 5,
-    "passed": 5,
-    "skipped": 0,
+    "tests": 6,
+    "passed": 6,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 5 passed, 0 skipped, 0 failed (live tip f9c2f799)",
-    "measured": "2026-11-26"
+    "source": "latest successful CI run on the default branch: 6 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "openapi-diff": {
-    "tests": 38,
-    "passed": 38,
-    "skipped": 0,
+    "tests": 39,
+    "passed": 39,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 38 passed, 0 skipped, 0 failed (live tip badafcda)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 39 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "opsledger": {
-    "tests": 137,
-    "passed": 137,
-    "skipped": 0,
+    "tests": 138,
+    "passed": 138,
     "failed": 0,
-    "source": "node --test test/hash.test.js test/ledger.test.js test/artifacts.test.js test/verify.test.js test/report.test.js test/cli.test.js: 137 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 138 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "osint-footprint-checker": {
-    "tests": 5,
-    "passed": 5,
-    "skipped": 0,
-    "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 5 passed, 0 skipped, 0 failed (live tip 32a29741)",
-    "measured": "2026-11-26"
-  },
-  "pe-import-lens": {
     "tests": 7,
     "passed": 7,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 3 passed, 0 skipped, 0 failed; node --test web/tests/web.test.mjs: 4 passed, 0 skipped, 0 failed (live tip cbc9030d)",
-    "measured": "2026-11-26"
+    "source": "latest successful CI run on the default branch: 7 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
+  },
+  "pe-import-lens": {
+    "tests": 5,
+    "passed": 5,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 5 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "preference-data-doctor": {
     "tests": 147,
     "passed": 147,
-    "skipped": 0,
     "failed": 0,
-    "source": "node --test test/cli.test.js test/findings.test.js test/loader.test.js test/redact.test.js test/repair.test.js test/report.test.js test/rules.test.js test/scanner.test.js test/schema.test.js: 147 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 147 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "privacyflow": {
     "tests": 50,
     "passed": 50,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 50 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 50 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "quanta-sentry": {
     "tests": 26,
-    "passed": 25,
-    "skipped": 1,
+    "passed": 26,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 25 passed, 1 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 26 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "rasgulla-ai": {
     "tests": 161,
-    "passed": 160,
-    "skipped": 1,
+    "passed": 161,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 160 passed, 1 skipped, 0 failed (live tip a8220ddf)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 161 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "redteamlabs": {
     "tests": 10,
@@ -362,147 +320,129 @@
     "measured": "2026-11-27"
   },
   "rulebench": {
-    "tests": 198,
-    "passed": 198,
-    "skipped": 0,
+    "tests": 200,
+    "passed": 200,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 198 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 200 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "secret-sniper": {
-    "tests": 69,
-    "passed": 69,
-    "skipped": 0,
+    "tests": 61,
+    "passed": 61,
     "failed": 0,
-    "source": "python secret_sniper.py selftest -> 69/69 checks",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 61 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "security-automation-scripts": {
     "tests": 22,
     "passed": 22,
-    "skipped": 0,
     "failed": 0,
-    "source": "node --test test/headers.test.js test/tls.test.js test/log-normalizer.test.js test/cli.test.js: 22 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 22 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "security-research": {
     "tests": 14,
     "passed": 14,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 14 passed, 0 skipped, 0 failed (live tip 417c8749)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 14 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "skill-supply-chain-auditor": {
     "tests": 125,
     "passed": 125,
-    "skipped": 0,
     "failed": 0,
-    "source": "node --test test/cli.test.js test/findings.test.js test/loader.test.js test/redact.test.js test/report.test.js test/rules.test.js test/scanner.test.js: 125 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 125 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "sri-guard": {
     "tests": 32,
     "passed": 32,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 32 passed, 0 skipped, 0 failed (live tip 6fe05817)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 32 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "subdangler": {
     "tests": 28,
     "passed": 28,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 28 passed, 0 skipped, 0 failed (live tip 49673a58)",
-    "measured": "2026-11-26"
+    "source": "latest successful CI run on the default branch: 28 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "taskforge": {
-    "tests": 17,
-    "passed": 17,
-    "skipped": 0,
+    "tests": 14,
+    "passed": 14,
     "failed": 0,
-    "source": "npm test in each workspace package (client vitest 3, server jest 14): 17 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 14 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "universal-hacker-kit": {
-    "tests": 18,
-    "passed": 18,
-    "skipped": 0,
+    "tests": 25,
+    "passed": 25,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 18 passed, 0 skipped, 0 failed (live tip e9499a41)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 25 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "violet-trace": {
     "tests": 34,
     "passed": 34,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 34 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 34 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "vocals": {
-    "tests": 7,
-    "passed": 7,
-    "skipped": 0,
+    "tests": 17,
+    "passed": 17,
     "failed": 0,
-    "source": "node --test tests/vocals.test.mjs: 7 passed, 0 skipped, 0 failed (live tip 9dc8aedd)",
-    "measured": "2026-11-26"
+    "source": "latest successful CI run on the default branch: 17 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "vulndesk": {
     "tests": 61,
     "passed": 61,
-    "skipped": 0,
     "failed": 0,
-    "source": "node --test test/*.test.js: 61 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 61 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "web-security-labs": {
-    "tests": 22,
-    "passed": 22,
-    "skipped": 0,
+    "tests": 4,
+    "passed": 4,
     "failed": 0,
-    "source": "node --test : 22 passed, 0 skipped",
-    "measured": "2026-11-25"
+    "source": "latest successful CI run on the default branch: 4 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "webapp-security-toolkit": {
     "tests": 44,
     "passed": 44,
-    "skipped": 0,
     "failed": 0,
-    "source": "node --test test/cli.test.js: 5 passed, 0 skipped, 0 failed; node --test test/findings.test.js: 8 passed, 0 skipped, 0 failed; node --test test/headers.test.js: 8 passed, 0 skipped, 0 failed; node --test test/scope.test.js: 15 passed, 0 skipped, 0 failed; node --test test/tls.test.js: 8 passed, 0 skipped, 0 failed (live tip b105a628)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 44 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "winapi-sentinel": {
-    "tests": 4,
-    "passed": 4,
-    "skipped": 0,
-    "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 4 passed, 0 skipped, 0 failed (live tip e3bc88b9)",
-    "measured": "2026-11-26"
-  },
-  "winapi-surface-auditor": {
     "tests": 5,
     "passed": 5,
-    "skipped": 0,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 5 passed, 0 skipped, 0 failed (live tip 9544d87c)",
-    "measured": "2026-11-26"
+    "source": "latest successful CI run on the default branch: 5 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
+  },
+  "winapi-surface-auditor": {
+    "tests": 6,
+    "passed": 6,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 6 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "wp-cve-hunter": {
-    "tests": 90,
-    "passed": 90,
-    "skipped": 0,
+    "tests": 95,
+    "passed": 95,
     "failed": 0,
-    "source": "pytest --junitxml on a fresh clone: 90 passed, 0 skipped, 0 failed (live tip c6cf0efc)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 95 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   },
   "xerj-ipv6-rate-limit-fix": {
     "tests": 4,
     "passed": 4,
-    "skipped": 0,
     "failed": 0,
-    "source": "node --test tools/corpus-hub-site/test_hub_usage_rate.mjs against xerj-org/xerj corpus-hub tip 5fdddc2: 4 passed, 0 skipped, 0 failed (live tip 5fdddc2f)",
-    "measured": "2026-11-27"
+    "source": "latest successful CI run on the default branch: 4 tests passing, 0 failing (CI log parsed 2026-12-06)",
+    "measured": "2026-12-06"
   }
 }
