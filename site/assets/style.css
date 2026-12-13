@@ -198,7 +198,7 @@ html{scrollbar-width:thin;scrollbar-color:#26262b var(--bg)}
 .btn-ghost:hover{border-color:var(--border);background:rgba(255,255,255,.07)}
 
 .stats{
-  list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+  list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
   margin:56px 0 0;padding:0;
 }
 .stat{padding:20px 22px}
