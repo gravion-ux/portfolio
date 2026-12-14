@@ -42,9 +42,9 @@ modern applications. I contribute bug fixes upstream to the projects I use.
 | Repositories whose own test suite runs in CI | 63 of 63 | Every workflow file audited on 2026-11-28 — each runs that repository's own suite on `push` and `pull_request` |
 | Node tools with zero runtime dependencies | 19 of 21 | `package.json` of each repository |
 | Python tools with zero runtime dependencies | 31 of 36 | `pyproject.toml` and `requirements.txt` of each repository |
-| Web applications reviewed | 4,200+ | Deduplicated research registries across ecommerce, SaaS and goodwill-disclosure hunts, recomputed 2026-12-13 (4,251 unique sites) |
-| WordPress plugin versions tested | 9,500+ | Local-lab target registry across three WordPress labs, recomputed 2026-12-13 (9,594 plugin target+version checks, no repeats) |
-| Verified vulnerability findings | 50+ | Lab-reproduced Medium/High/Critical findings held for responsible disclosure, audited 2026-12-13 |
+| Web applications reviewed | 6,300+ | Deduplicated research registries across ecommerce, SaaS and goodwill-disclosure hunts, recomputed 2026-12-14 (6,313 unique sites) |
+| WordPress plugin versions tested | 12,500+ | Local-lab target registry across three WordPress labs, recomputed 2026-12-14 (12,546 plugin target+version checks, no repeats) |
+| Verified vulnerability findings | 90+ | Lab-reproduced findings held for responsible disclosure, audited 2026-12-14 (91 unique plugins with lab-verified drafts) |
 Nothing on this site is estimated. The inventory is regenerated from the live GitHub
 API by `tools/refresh_projects.py`, and the test counts come from
 `tools/verified-tests.json`, which records the exact command used for each count.
