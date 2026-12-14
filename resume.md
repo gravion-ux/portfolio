@@ -53,6 +53,7 @@ of them MIT licensed — and contributes fixes upstream to the projects I use.
 - Built and published 63 security and developer tools — 63 MIT licensed —
   with 6,015 measured tests across 63 repositories
 - Fixed the Corpus Hub IPv6 rate limiter upstream in xerj-org/xerj
+- Verified disclosure credit: BA Book Everything 1.8.39 changelog (WordPress.org) — "Reported by Priyanshu Kumar Thakur" for the zero-amount manual-confirmation fix: https://wordpress.org/plugins/ba-book-everything/#developers
 
 ---
 
