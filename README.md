@@ -232,7 +232,7 @@ were read - leaderboards move every day, so each one is published with its date:
 - [Intigriti](https://app.intigriti.com/profile/bugbountypkt143) — researcher profile under the `bugbountypkt143` handle, with one submission on the public profile.
 - [YesWeHack](https://yeswehack.com/hunters/bugbountypkt143) — hunter rank 9273 with 99 points and 7 reports on 27 Nov 2026.
 
-The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its 1.19.9 changelog for a security fix released on 27 Nov 2026. BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount.
+The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its 1.19.9 changelog for a security fix released on 27 Nov 2026. BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount. WebToffee credited Priyanshu Kumar Thakur by name for two reported security issues fixed in WP Migration Duplicator 1.6.3. XLTab confirmed and fixed a reported security issue with credit to Priyanshu Kumar Thakur. Realtyna confirmed and fixed a reported IDOR issue in WPL Real Estate Listing 5.6.2 and paid a $20 reward for the responsible disclosure.
 
 ## Evidence
 
