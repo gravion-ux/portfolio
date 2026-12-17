@@ -23,7 +23,7 @@ and **OWASP API Top 10**: finding authorization flaws (BOLA and IDOR),
 authentication and session-handling weaknesses, injection, and unsafe business logic,
 then writing reports that engineers can act on.
 
-Alongside that, I build and maintain **open-source tooling** — 63 published
+Alongside that, I build and maintain **open-source tooling** — 64 published
 projects, all of them MIT licensed — covering vulnerability triage, detection-rule
 conformance, engagement evidence, and auditing for the AI systems that ship beside
 modern applications. I contribute bug fixes upstream to the projects I use.
@@ -34,14 +34,14 @@ modern applications. I contribute bug fixes upstream to the projects I use.
 
 | Claim | Value | Source |
 | --- | --- | --- |
-| Authored open-source projects | 63 | The 87 public repositories minus this profile repository, this website repository, and twenty-two forks of other maintainers' projects |
-| Test cases across 63 projects | 7,391 passing, 0 failing (CI-measured 6 Dec 2026) | Each repository's latest successful CI run on its default branch, parsed from CI logs on 2026-12-06; all 63 repositories ship a suite |
+| Authored open-source projects | 64 | The 91 public repositories minus this profile repository, this website repository, and twenty-five forks of other maintainers' projects |
+| Test cases across 64 projects | 8,077 passing, 0 failing (63 projects CI-measured 6 Dec 2026; pycspcage 686 tests run locally 17 Dec 2026) | Each repository's latest successful CI run on its default branch, parsed from CI logs on 2026-12-06, plus pycspcage's 686-test suite run locally on 2026-12-17; all 64 repositories ship a suite |
 | The five flagship builds | 1,887 + 90 + 46 + 58 + 38 = 2,119 tests | `gravion-ai`, `wp-cve-hunter`, `llm-redteam-kit`, `mcp-shield`, `jwt-auditor` |
-| MIT licensed | 63 of 63 | GitHub licence detection plus a byte-for-byte comparison with the canonical MIT text on every project repository, re-checked 2026-11-28; `security-research` and `gravion-bot` received MIT licences on 2026-11-27 |
-| Repositories with a CI workflow | 63 of 63 | The `.github/workflows` directory of each repository |
-| Repositories whose own test suite runs in CI | 63 of 63 | Every workflow file audited on 2026-11-28 — each runs that repository's own suite on `push` and `pull_request` |
+| MIT licensed | 64 of 64 | GitHub licence detection plus a byte-for-byte comparison with the canonical MIT text on every project repository, re-checked 2026-11-28; `security-research` and `gravion-bot` received MIT licences on 2026-11-27; pycspcage MIT confirmed via GitHub licence detection on 2026-12-17 |
+| Repositories with a CI workflow | 64 of 64 | The `.github/workflows` directory of each repository; pycspcage workflow verified 2026-12-17 |
+| Repositories whose own test suite runs in CI | 64 of 64 | Every workflow file audited on 2026-11-28, pycspcage on 2026-12-17 — each runs that repository's own suite on `push` and `pull_request` |
 | Node tools with zero runtime dependencies | 19 of 21 | `package.json` of each repository |
-| Python tools with zero runtime dependencies | 31 of 36 | `pyproject.toml` and `requirements.txt` of each repository |
+| Python tools with zero runtime dependencies | 32 of 37 | `pyproject.toml` and `requirements.txt` of each repository |
 | Web applications reviewed | 6,300+ | Deduplicated research registries across ecommerce, SaaS and goodwill-disclosure hunts, recomputed 2026-12-14 (6,313 unique sites) |
 | WordPress plugin versions tested | 12,500+ | Local-lab target registry across three WordPress labs, recomputed 2026-12-14 (12,546 plugin target+version checks, no repeats) |
 | Verified vulnerability findings | 90+ | Lab-reproduced findings held for responsible disclosure, audited 2026-12-14 (91 unique plugins with lab-verified drafts) |
@@ -57,6 +57,7 @@ API by `tools/refresh_projects.py`, and the test counts come from
 
 | Project | What it does | Tests |
 | --- | --- | --- |
+| [pycspcage](https://github.com/gravion-ux/pycspcage) | Zero-dependency Python Content-Security-Policy (CSP Level 3) firewall, XSS-bypass auditor, and safe header builder. | 686 tests |
 | [iamosiac](https://github.com/gravion-ux/iamosiac) | Offline cloud-IAM policy review and permission-relationship visualization data, with least-privilege remediation hints. | 62 tests |
 | [wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter) | Match WordPress plugin and theme versions against known CVEs — a defensive, authorised-testing CLI for site owners and bug bounty researchers. | 95 tests |
 | [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) | Authorized LLM red-teaming evaluation toolkit: OWASP LLM Top 10 probe packs, heuristic scoring, CI regression gates. | 48 tests |
@@ -185,7 +186,7 @@ Sponsors — eight monthly from $5, and six one-time from $25.
 🔗 [Sponsor on GitHub](https://github.com/sponsors/gravion-ux)
 
 The tools stay free and free of telemetry whether or not anyone sponsors them.
-All 63 published projects carry the MIT licence.
+All 64 published projects carry the MIT licence.
 
 ---
 
