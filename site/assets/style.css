@@ -359,60 +359,6 @@ html{scrollbar-width:thin;scrollbar-color:#26262b var(--bg)}
 .service-deliverable{margin-top:auto !important;padding-top:14px;border-top:1px dashed rgba(255,255,255,.12);font-size:.9rem !important}
 .services-note{color:var(--muted);margin-top:30px;max-width:760px}
 
-/* ---------- support / buy me a coffee ---------- */
-.support-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.pay-card{padding:30px;display:flex;flex-direction:column;gap:14px}
-.pay-head{display:flex;align-items:center;gap:12px}
-.pay-ico{
-  width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:12px;
-  background:var(--accent-dim);border:1px solid var(--border);color:var(--accent-bright);
-}
-.pay-letter{font-family:var(--font-display);font-weight:700;font-size:1.3rem}
-.pay-head h3{font-family:var(--font-display);font-size:1.25rem;margin:0}
-.pay-badge{
-  margin-left:auto;font-family:var(--font-mono);font-size:.7rem;color:var(--accent-soft);
-  border:1px solid var(--border);padding:4px 9px;border-radius:999px;white-space:nowrap;
-}
-.pay-card p{color:var(--muted);margin:0;font-size:.97rem}
-.pay-cta{align-self:flex-start;margin-top:auto}
-.pay-id-row{display:flex;gap:10px;align-items:stretch;margin-top:auto}
-.pay-id{
-  flex:1;display:flex;align-items:center;font-family:var(--font-mono);font-size:.92rem;color:var(--text);
-  background:rgba(0,0,0,.35);border:1px solid var(--border-soft);border-radius:10px;
-  padding:11px 13px;overflow-wrap:anywhere;
-}
-.copy-btn{
-  flex:none;font:inherit;font-size:.85rem;font-weight:600;color:#fff;background:var(--accent);
-  border:0;border-radius:10px;padding:0 18px;cursor:pointer;
-  transition:background .2s ease,color .2s ease;
-}
-.copy-btn:hover{background:var(--accent-bright)}
-.copy-btn.copied{background:var(--panel-strong);color:var(--accent-soft)}
-.pay-qr{width:148px;height:148px;border-radius:14px;background:#fff;padding:8px}
-.addr-list{display:flex;flex-direction:column;gap:14px}
-.addr-net{
-  display:block;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.05em;
-  color:var(--accent-soft);margin-bottom:6px;text-transform:uppercase;
-}
-.addr-row .pay-id-row{margin-top:0}
-.pay-note{font-size:.88rem !important;color:var(--muted-2) !important}
-.support-note{margin:28px 0 0;text-align:center;color:var(--muted)}
-/* The header is fixed. On a page without the hero, the first block needs the
-   same clearance the hero gives itself, or the title sits under the header. */
-.support-page > main > .section:first-of-type{padding-top:calc(var(--header-h) + 56px)}
-.verify-panel{margin-top:34px;padding:32px}
-.verify-panel h3{font-family:var(--font-display);font-size:1.35rem;margin:0 0 10px}
-.verify-panel>p{color:var(--muted);margin:0 0 22px;max-width:760px}
-.verify-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.verify-form label{display:flex;flex-direction:column;gap:7px;font-size:.9rem;color:var(--muted)}
-.verify-form input,.verify-form select{
-  font:inherit;font-size:.95rem;color:var(--text);background:rgba(0,0,0,.35);
-  border:1px solid var(--border-soft);border-radius:10px;padding:11px 13px;width:100%;
-}
-.verify-form input:focus,.verify-form select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
-.vf-wide{grid-column:1/-1}
-.verify-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:4px}
-
 /* ---------- contact ---------- */
 .social-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 26px;padding:0}
 .social-card{padding:22px 26px;display:flex;flex-direction:column;gap:3px;color:var(--text)}
@@ -480,82 +426,6 @@ html{scrollbar-width:thin;scrollbar-color:#26262b var(--bg)}
   [data-tilt]{transform:none !important}
 }
 
-/* ---------- support: unified chooser ---------- */
-.support-one{padding:32px;max-width:840px;margin:0 auto}
-.support-one .so-sub{color:var(--muted);margin:14px 0 6px;font-size:.97rem;max-width:700px}
-.so-label{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-soft);margin:24px 0 10px}
-.so-methods{display:flex;flex-wrap:wrap;gap:10px}
-.so-method{
-  display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 16px;cursor:pointer;
-  background:var(--panel);border:1px solid var(--border-soft);border-radius:14px;color:var(--text);
-  font-family:var(--font-display);font-size:.98rem;transition:border-color .15s,background .15s;
-}
-.so-method span{font-family:var(--font-body);font-size:.72rem;color:var(--muted)}
-.so-method:hover{border-color:var(--border)}
-.so-method.is-active{border-color:var(--accent);background:var(--accent-dim)}
-.so-amounts{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
-.so-amt{
-  padding:10px 18px;cursor:pointer;border-radius:999px;color:var(--text);
-  background:var(--panel);border:1px solid var(--border-soft);font-family:var(--font-display);font-size:.95rem;
-}
-.so-amt.is-active{border-color:var(--accent);background:var(--accent-dim)}
-#soCustom{
-  width:130px;padding:10px 14px;border-radius:999px;color:var(--text);
-  background:var(--panel);border:1px solid var(--border-soft);font-size:.95rem;
-}
-#soCustom:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
-.so-pane{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.so-pane p{color:var(--muted);margin:0;font-size:.97rem;max-width:640px}
-.so-pane .pay-cta{margin-top:4px}
-.so-net-label{display:flex;flex-direction:column;gap:7px;font-size:.9rem;color:var(--muted)}
-.so-net-label select{
-  padding:11px 13px;border-radius:12px;color:var(--text);max-width:440px;
-  background:var(--bg-2);border:1px solid var(--border-soft);font-size:.95rem;
-}
-.so-verify{margin-top:30px;border-top:1px solid var(--border-soft);padding-top:20px}
-.so-verify summary{cursor:pointer;font-family:var(--font-display);font-size:1.1rem;color:var(--text)}
-.so-verify summary:hover{color:var(--accent-bright)}
-.so-verify-body{padding-top:16px}
-.so-verify-body>p{color:var(--muted);margin:0 0 20px;max-width:760px}
-@media (max-width:640px){ .support-one{padding:22px} }
-
-/* ---------- support chooser v2: compact modern ---------- */
-.support-one{padding:26px 28px;max-width:760px;border-radius:22px}
-.support-one .pay-head h3{font-size:1.15rem}
-.support-one .so-sub{margin:10px 0 18px;font-size:.93rem}
-.so-methods{
-  display:flex;gap:4px;padding:5px;border-radius:999px;
-  background:rgba(255,255,255,.04);border:1px solid var(--border-soft);
-}
-.so-method{
-  flex:1;align-items:center;text-align:center;padding:9px 6px;border-radius:999px;
-  background:transparent;border:1px solid transparent;font-size:.92rem;white-space:nowrap;
-}
-.so-method.is-active{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 6px 22px var(--accent-glow)}
-.so-amounts{margin-top:14px}
-.so-amt{padding:8px 16px;font-size:.9rem}
-#soCustom{width:110px;padding:8px 13px}
-.so-pane{margin-top:18px;padding-top:18px;border-top:1px solid var(--border-soft)}
-.so-pane p{font-size:.93rem}
-.so-upi-row{display:flex;gap:20px;align-items:center}
-.so-upi-row .pay-qr{width:118px;height:118px;border-radius:14px;flex:none}
-.so-upi-side{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-.so-upi-side .pay-id-row{margin-top:0}
-.so-verify{margin-top:22px;padding-top:16px}
-.so-verify summary{font-size:1rem}
-@media (max-width:640px){
-  .so-methods{flex-wrap:wrap;border-radius:18px}
-  .so-method{flex:1 1 30%}
-  .so-upi-row{flex-direction:column;align-items:flex-start}
-}
-
-/* ---------- support chooser v3: pane visibility + layout fixes ---------- */
-.so-pane[hidden]{display:none !important}
-.so-methods{background:rgba(0,0,0,.38);border-color:rgba(255,255,255,.14);gap:4px}
-.so-upi-row{width:100%}
-.so-upi-side{flex:1;min-width:0}
-.so-upi-side .pay-id-row{flex-wrap:wrap}
-
 /* ---------- logo polish ---------- */
 .brand-mark{width:38px;height:38px;filter:drop-shadow(0 0 14px rgba(255,41,22,.45))}
 .brand-mark-sm{width:26px;height:26px;vertical-align:-6px}
@@ -605,3 +475,7 @@ html{scrollbar-width:thin;scrollbar-color:#26262b var(--bg)}
 
 /* ---------- eye logo (img marks) ---------- */
 img.brand-mark{border-radius:50%;object-fit:cover}
+
+.voice-demo{margin:12px 0}
+.voice-demo-label{font-family:var(--font-mono);font-size:.78rem;color:var(--muted);margin:10px 0 4px}
+.voice-demo audio{width:100%;height:38px}

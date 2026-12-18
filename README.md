@@ -11,7 +11,6 @@
 🔗 [LinkedIn](https://www.linkedin.com/in/priyanshukumarthakur) ·
 🔗 [Fiverr](https://www.fiverr.com/ig_priyanshu) ·
 🔗 [GitHub](https://github.com/gravion-ux) ·
-🔗 [Sponsor](https://github.com/sponsors/gravion-ux)
 
 ---
 
@@ -177,19 +176,6 @@ permission review, and post-quantum migration-readiness inventory.
 
 ---
 
-## Support the open-source work
-
-Sponsorship pays for the parts nobody sees: issue triage, CI maintenance, dependency
-review of my own tools, and the next release. Fourteen tiers are published on GitHub
-Sponsors — eight monthly from $5, and six one-time from $25.
-
-🔗 [Sponsor on GitHub](https://github.com/sponsors/gravion-ux)
-
-The tools stay free and free of telemetry whether or not anyone sponsors them.
-All 64 published projects carry the MIT licence.
-
----
-
 ## How I work
 
 1. Read the code path first, before running tools.
@@ -206,11 +192,9 @@ All 64 published projects carry the MIT licence.
 | --- | --- |
 | `site/` | The static website served by GitHub Pages |
 | `site/assets/projects.json` | Generated project inventory, built from the live GitHub API |
-| `site/support.html` | The sponsorship page: the tier ladder, what each tier includes, and where a name gets placed |
 | `tools/refresh_projects.py` | Regenerates the inventory. Run it whenever stars or descriptions change. |
 | `tools/sync_project_tables.py` | Regenerates the project tables in this README from the inventory. |
 | `tools/verified-tests.json` | Measured test counts, with the command used for each one |
-| `docs/sponsors-setup.md` | The GitHub Sponsors content pack: bio, introduction, tiers and signup steps |
 | `docs/launch-checklist.md` | The distribution checklist for launching the profile |
 | `resume.md` | The short resume version |
 
