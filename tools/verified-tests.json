@@ -79,13 +79,6 @@
     "source": "pytest --junitxml on a fresh clone: 156 passed, 0 skipped",
     "measured": "2026-11-25"
   },
-  "chatsphere": {
-    "tests": 25,
-    "passed": 25,
-    "failed": 0,
-    "source": "latest successful CI run on the default branch: 25 tests passing, 0 failing (CI log parsed 2026-12-06)",
-    "measured": "2026-12-06"
-  },
   "cipherbench": {
     "tests": 30,
     "passed": 30,
@@ -98,20 +91,6 @@
     "passed": 67,
     "failed": 0,
     "source": "latest successful CI run on the default branch: 67 tests passing, 0 failing (CI log parsed 2026-12-06)",
-    "measured": "2026-12-06"
-  },
-  "cookie-audit": {
-    "tests": 39,
-    "passed": 39,
-    "failed": 0,
-    "source": "latest successful CI run on the default branch: 39 tests passing, 0 failing (CI log parsed 2026-12-06)",
-    "measured": "2026-12-06"
-  },
-  "expensemate": {
-    "tests": 37,
-    "passed": 37,
-    "failed": 0,
-    "source": "latest successful CI run on the default branch: 37 tests passing, 0 failing (CI log parsed 2026-12-06)",
     "measured": "2026-12-06"
   },
   "fixqueue": {
@@ -248,13 +227,6 @@
     "source": "latest successful CI run on the default branch: 113 tests passing, 0 failing (CI log parsed 2026-12-06)",
     "measured": "2026-12-06"
   },
-  "memsafety-lab": {
-    "tests": 6,
-    "passed": 6,
-    "failed": 0,
-    "source": "latest successful CI run on the default branch: 6 tests passing, 0 failing (CI log parsed 2026-12-06)",
-    "measured": "2026-12-06"
-  },
   "openapi-diff": {
     "tests": 39,
     "passed": 39,
@@ -354,25 +326,11 @@
     "source": "latest successful CI run on the default branch: 125 tests passing, 0 failing (CI log parsed 2026-12-06)",
     "measured": "2026-12-06"
   },
-  "sri-guard": {
-    "tests": 32,
-    "passed": 32,
-    "failed": 0,
-    "source": "latest successful CI run on the default branch: 32 tests passing, 0 failing (CI log parsed 2026-12-06)",
-    "measured": "2026-12-06"
-  },
   "subdangler": {
     "tests": 28,
     "passed": 28,
     "failed": 0,
     "source": "latest successful CI run on the default branch: 28 tests passing, 0 failing (CI log parsed 2026-12-06)",
-    "measured": "2026-12-06"
-  },
-  "taskforge": {
-    "tests": 14,
-    "passed": 14,
-    "failed": 0,
-    "source": "latest successful CI run on the default branch: 14 tests passing, 0 failing (CI log parsed 2026-12-06)",
     "measured": "2026-12-06"
   },
   "universal-hacker-kit": {
@@ -424,13 +382,6 @@
     "source": "latest successful CI run on the default branch: 5 tests passing, 0 failing (CI log parsed 2026-12-06)",
     "measured": "2026-12-06"
   },
-  "winapi-surface-auditor": {
-    "tests": 6,
-    "passed": 6,
-    "failed": 0,
-    "source": "latest successful CI run on the default branch: 6 tests passing, 0 failing (CI log parsed 2026-12-06)",
-    "measured": "2026-12-06"
-  },
   "wp-cve-hunter": {
     "tests": 95,
     "passed": 95,
@@ -438,11 +389,67 @@
     "source": "latest successful CI run on the default branch: 95 tests passing, 0 failing (CI log parsed 2026-12-06)",
     "measured": "2026-12-06"
   },
-  "xerj-ipv6-rate-limit-fix": {
-    "tests": 4,
-    "passed": 4,
+  "ad-attack-path-analyzer": {
+    "tests": 16,
+    "passed": 16,
     "failed": 0,
-    "source": "latest successful CI run on the default branch: 4 tests passing, 0 failing (CI log parsed 2026-12-06)",
-    "measured": "2026-12-06"
+    "source": "latest successful CI run on the default branch: 16 tests passing, 0 failing (CI log parsed 2026-12-18)",
+    "measured": "2026-12-18"
+  },
+  "android-intent-chain-auditor": {
+    "tests": 28,
+    "passed": 28,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 28 tests passing, 0 failing (CI log parsed 2026-12-18)",
+    "measured": "2026-12-18"
+  },
+  "apk-static-analyzer": {
+    "tests": 10,
+    "passed": 10,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 10 tests passing, 0 failing (CI log parsed 2026-12-18)",
+    "measured": "2026-12-18"
+  },
+  "aws-deputy-chain": {
+    "tests": 26,
+    "passed": 26,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 26 tests passing, 0 failing (CI log parsed 2026-12-18)",
+    "measured": "2026-12-18"
+  },
+  "aws-iam-policy-analyzer": {
+    "tests": 19,
+    "passed": 19,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 19 tests passing, 0 failing (CI log parsed 2026-12-18)",
+    "measured": "2026-12-18"
+  },
+  "kerberos-delegation-chain-analyzer": {
+    "tests": 31,
+    "passed": 31,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 31 tests passing, 0 failing (CI log parsed 2026-12-18)",
+    "measured": "2026-12-18"
+  },
+  "pcap-lite-analyzer": {
+    "tests": 11,
+    "passed": 11,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 11 tests passing, 0 failing (CI log parsed 2026-12-18)",
+    "measured": "2026-12-18"
+  },
+  "relaygraph-auditor": {
+    "tests": 31,
+    "passed": 31,
+    "failed": 0,
+    "source": "latest successful CI run on the default branch: 31 tests passing, 0 failing (CI log parsed 2026-12-18)",
+    "measured": "2026-12-18"
+  },
+  "pycspcage": {
+    "tests": 686,
+    "passed": 686,
+    "failed": 0,
+    "source": "686-test suite run locally 2026-12-17",
+    "measured": "2026-12-17"
   }
 }

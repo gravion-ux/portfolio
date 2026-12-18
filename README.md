@@ -34,7 +34,7 @@ modern applications. I contribute bug fixes upstream to the projects I use.
 | Claim | Value | Source |
 | --- | --- | --- |
 | Authored open-source projects | 64 | The 78 public repositories minus this profile repository, this website repository, and twelve forks of other maintainers' projects |
-| Test cases across 64 projects | 8,077 passing, 0 failing (63 projects CI-measured 6 Dec 2026; pycspcage 686 tests run locally 17 Dec 2026) | Each repository's latest successful CI run on its default branch, parsed from CI logs on 2026-12-06, plus pycspcage's 686-test suite run locally on 2026-12-17; all 64 repositories ship a suite |
+| Test cases across 64 projects | 8,086 passing, 0 failing (64 projects; CI-measured 6 Dec 2026, pycspcage 686 tests run locally 17 Dec 2026, 8 newest flagships CI-measured 18 Dec 2026) | Each repository's latest successful CI run on its default branch, parsed from CI logs on 2026-12-06, plus pycspcage's 686-test suite run locally on 2026-12-17 and the 8 newest flagships' CI logs parsed on 2026-12-18; all 64 repositories ship a suite |
 | The five flagship builds | 1,887 + 90 + 46 + 58 + 38 = 2,119 tests | `gravion-ai`, `wp-cve-hunter`, `llm-redteam-kit`, `mcp-shield`, `jwt-auditor` |
 | MIT licensed | 64 of 64 | GitHub licence detection plus a byte-for-byte comparison with the canonical MIT text on every project repository, re-checked 2026-11-28; `security-research` and `gravion-bot` received MIT licences on 2026-11-27; pycspcage MIT confirmed via GitHub licence detection on 2026-12-17 |
 | Repositories with a CI workflow | 64 of 64 | The `.github/workflows` directory of each repository; pycspcage workflow verified 2026-12-17 |
@@ -56,12 +56,12 @@ API by `tools/refresh_projects.py`, and the test counts come from
 
 | Project | What it does | Tests |
 | --- | --- | --- |
-| [pycspcage](https://github.com/gravion-ux/pycspcage) | Zero-dependency Python Content-Security-Policy (CSP Level 3) firewall, XSS-bypass auditor, and safe header builder. | 686 tests |
 | [iamosiac](https://github.com/gravion-ux/iamosiac) | Offline cloud-IAM policy review and permission-relationship visualization data, with least-privilege remediation hints. | 62 tests |
 | [wp-cve-hunter](https://github.com/gravion-ux/wp-cve-hunter) | Match WordPress plugin and theme versions against known CVEs — a defensive, authorised-testing CLI for site owners and bug bounty researchers. | 95 tests |
 | [llm-redteam-kit](https://github.com/gravion-ux/llm-redteam-kit) | Authorized LLM red-teaming evaluation toolkit: OWASP LLM Top 10 probe packs, heuristic scoring, CI regression gates. | 48 tests |
 | [mcp-shield](https://github.com/gravion-ux/mcp-shield) | Defensive security auditor for MCP server configurations and tool definitions. | 58 tests |
 | [jwt-auditor](https://github.com/gravion-ux/jwt-auditor) | Defensive security auditor for JSON Web Tokens: alg=none, weak HMAC secrets, embedded keys, kid injection, lifetime and claim hygiene. | 38 tests |
+| [pycspcage](https://github.com/gravion-ux/pycspcage) | Zero-dependency Python Content-Security-Policy (CSP Level 3) firewall, XSS-bypass auditor, and safe header builder. | 686 tests |
 | [rulebench](https://github.com/gravion-ux/rulebench) | Sigma rule conformance harness: run rules against events, lint them, and measure coverage against the MITRE knowledge base. | 200 tests |
 | [fixqueue](https://github.com/gravion-ux/fixqueue) | Merge SARIF, Trivy, Grype and OSV scanner output into one deduplicated, EPSS and KEV prioritized fix queue. | 159 tests |
 | [opsledger](https://github.com/gravion-ux/opsledger) | Tamper-evident evidence ledger for red-team engagements: hash-chained events and a signed manifest. | 138 tests |
@@ -70,15 +70,18 @@ API by `tools/refresh_projects.py`, and the test counts come from
 | [accessweave](https://github.com/gravion-ux/accessweave) | Offline identity-relationship and directory-permission review from explicitly exported inventory data. | 35 tests |
 | [gravion-revkit](https://github.com/gravion-ux/gravion-revkit) | Read-only triage for PE, ELF, Mach-O, APK, DEX, JavaScript, HAR and PCAP artifacts, turned into one deterministic evidence-linked case file with severity, confidence and offsets. | 34 tests |
 | [violet-trace](https://github.com/gravion-ux/violet-trace) | A safe purple-team validation harness for defensive telemetry and detection-rule tests. | 34 tests |
+| [kerberos-delegation-chain-analyzer](https://github.com/gravion-ux/kerberos-delegation-chain-analyzer) | Find Kerberos delegation abuse chains to Domain Admin: unconstrained, constrained S4U and RBCD attack paths in Active Directory, offline, with minimum fix-set. | 31 tests |
+| [relaygraph-auditor](https://github.com/gravion-ux/relaygraph-auditor) | NTLM relay attack surface auditor: SMB signing, LDAP channel binding and AD CS ESC8 relay paths mapped offline with minimum remediation set. | 31 tests |
 | [cipherbench](https://github.com/gravion-ux/cipherbench) | A benchmark and interoperability test harness specification for vetted post-quantum cryptographic providers. | 30 tests |
 | [subdangler](https://github.com/gravion-ux/subdangler) | Dangling DNS and subdomain takeover risk checker: resolves CNAME records over DNS-over-HTTPS, matches them against takeover-prone services and reports the ones that look unclaimed. Authorised use only. | 28 tests |
 | [gravion-hunter](https://github.com/gravion-ux/gravion-hunter) | Autonomous bug bounty agent framework — scope-locked hunting, a hard 7-question validation gate, dedupe-in-the-loop, and a validity brake on autopilot submission. | 27 tests |
+| [aws-deputy-chain](https://github.com/gravion-ux/aws-deputy-chain) | AWS confused deputy and cross-account trust analyzer: transitive AssumeRole trust-laundering paths to admin, ExternalId quality checks, what-if fix ranking. | 26 tests |
 | [quanta-sentry](https://github.com/gravion-ux/quanta-sentry) | Cryptographic inventory and post-quantum migration-readiness reporting from source and configuration evidence. | 26 tests |
 | [universal-hacker-kit](https://github.com/gravion-ux/universal-hacker-kit) | A Claude Code command kit for bug bounty hunting: write, triage, gotchas and dedupe commands for drafting and validating reports before submission (free edition). | 25 tests |
 | [fuzzharbor](https://github.com/gravion-ux/fuzzharbor) | A reproducible local fuzzing campaign manager and crash triage toolkit. | 22 tests |
+| [aws-iam-policy-analyzer](https://github.com/gravion-ux/aws-iam-policy-analyzer) | Offline AWS IAM policy analyzer: privilege escalation paths via PassRole and AssumeRole, wildcard admin detection, public S3 bucket policy checks. | 19 tests |
+| [ad-attack-path-analyzer](https://github.com/gravion-ux/ad-attack-path-analyzer) | BloodHound-style Active Directory attack-path analyzer in pure Python: shortest path to Domain Admins, Kerberoasting and AS-REP roasting detection, dangerous ACL report. | 16 tests |
 | [redteamlabs](https://github.com/gravion-ux/redteamlabs) | Three local WordPress labs for authorised plugin testing: a CLI and a web dashboard that start, stop and health-check three lab instances on fixed ports, with setup scripts and systemd units for a repeatable rig. Binds to localhost only and ships no credentials. | 10 tests |
-| [memsafety-lab](https://github.com/gravion-ux/memsafety-lab) | Educational memory-safety lab: scans C source for the unsafe functions behind classic buffer overflows and prints the safe replacement for every hit as a fix checklist. | 6 tests |
-| [winapi-surface-auditor](https://github.com/gravion-ux/winapi-surface-auditor) | Defensive code review for C and C++ source: scans Windows API usage patterns tied to cross-process injection, input interception and legacy process creation, and explains the safer alternative for each hit. It ships no exploit code. | 6 tests |
 | [pe-import-lens](https://github.com/gravion-ux/pe-import-lens) | Dependency-free Windows PE import-table triage: lists every imported function and flags the imports tied to process injection, process hollowing, keylogging and anti-analysis checks. The target file is only parsed, never executed. | 5 tests |
 | [winapi-sentinel](https://github.com/gravion-ux/winapi-sentinel) | Static source-code triage for risky Windows API usage patterns, flagging single sensitive calls and multi-call injection chains with file and line evidence for every finding. | 5 tests |
 
@@ -113,12 +116,11 @@ API by `tools/refresh_projects.py`, and the test counts come from
 | [privacyflow](https://github.com/gravion-ux/privacyflow) | Validates authorized WireGuard profiles and plans safe VPN rotation workflows. | 50 tests |
 | [webapp-security-toolkit](https://github.com/gravion-ux/webapp-security-toolkit) | Authorized-only web and API security assessment toolkit: header analysis, TLS posture, scope enforcement, structured findings. | 44 tests |
 | [agent-browser](https://github.com/gravion-ux/agent-browser) | Visible Playwright browser starter with an explicit domain allow-list and explicit stop conditions. | 43 tests |
-| [cookie-audit](https://github.com/gravion-ux/cookie-audit) | Pure Python cookie security analyzer: audits Set-Cookie headers for missing or weak security attributes, taking input from a file, a URL or standard input, with text or JSON reports and a severity threshold for CI. | 39 tests |
 | [openapi-diff](https://github.com/gravion-ux/openapi-diff) | OpenAPI 3.x breaking-change differ with CI-friendly exit codes: resolves local references so schemas are compared by effective shape, then classifies every change as breaking, non-breaking or informational with a location and a reason. | 39 tests |
-| [sri-guard](https://github.com/gravion-ux/sri-guard) | Subresource Integrity checker for HTML pages: finds external scripts and stylesheets whose integrity metadata is missing, malformed or does not match the served content, and reports the missing crossorigin attribute that stops the browser enforcing it. | 32 tests |
 | [security-automation-scripts](https://github.com/gravion-ux/security-automation-scripts) | Small Node.js and Bash utilities: header analysis, TLS configuration check, log parsing helpers. | 22 tests |
 | [api-security-testing](https://github.com/gravion-ux/api-security-testing) | Read-only BOLA and cross-tenant detector with a rate-limit probe, backed by a local mock API for reproducible demos. | 20 tests |
 | [gravion-blindshield](https://github.com/gravion-ux/gravion-blindshield) | Blind protection for Python and JavaScript with an equivalence proof - selective transforms, decoy loops, per-build watermarks and a report that the protected build still behaves identically. | 18 tests |
+| [pcap-lite-analyzer](https://github.com/gravion-ux/pcap-lite-analyzer) | Raw pcap packet analyzer in pure Python: Ethernet/IP/TCP/UDP/DNS parsing, port-scan detection, DNS tunneling and cleartext credential detection. | 11 tests |
 | [osint-footprint-checker](https://github.com/gravion-ux/osint-footprint-checker) | Scores the public footprint of an asset you own from a JSON snapshot: security.txt, security headers, SPF and DMARC, dangling CNAMEs and TLS posture, with the fix for every finding. Offline and snapshot-based. | 7 tests |
 | [web-security-labs](https://github.com/gravion-ux/web-security-labs) | Four OWASP-style labs (IDOR, XSS, broken-auth, logic-flaw), each with a vulnerable and a secure variant, loopback-only by design. | 4 tests |
 
@@ -126,20 +128,18 @@ API by `tools/refresh_projects.py`, and the test counts come from
 
 | Project | What it does | Tests |
 | --- | --- | --- |
+| [android-intent-chain-auditor](https://github.com/gravion-ux/android-intent-chain-auditor) | Android intent redirection and deep-link hijacking auditor: exported component attack chains to private components, cross-app deep-link collisions, SARIF output. | 28 tests |
 | [android-emulator-lab](https://github.com/gravion-ux/android-emulator-lab) | Reproducible Android emulator lab for mobile security work - pinned SDK and AVD setup, Frida hooks, mitmproxy capture and scripted deep tests in CI and locally. | 14 tests |
+| [apk-static-analyzer](https://github.com/gravion-ux/apk-static-analyzer) | Android APK static analyzer: manifest parsing, exported components, dangerous permissions, hardcoded secrets and cleartext traffic detection, offline. | 10 tests |
 
 ### Upstream contribution and other
 
 | Project | What it does | Tests |
 | --- | --- | --- |
 | [catalog-forge](https://github.com/gravion-ux/catalog-forge) | Crawls a shop catalog and serves it as a storefront. | 156 tests |
-| [expensemate](https://github.com/gravion-ux/expensemate) | ExpenseMate — React Native (Expo) expense tracker in TypeScript: categories, monthly summaries, breakdown charts, AsyncStorage persistence, multi-currency, dark theme. | 37 tests |
-| [chatsphere](https://github.com/gravion-ux/chatsphere) | ChatSphere — real-time chat app (direct and group) with Socket.io and MongoDB: JWT-authenticated sockets, presence, typing indicators, unread counts; React frontend. | 25 tests |
 | [vocals](https://github.com/gravion-ux/vocals) | Browser voice and song studio: record or clone a voice, generate a procedural beat and mix and master a WAV export, with an optional bring-your-own AI voice endpoint that keeps the key in the browser. | 17 tests |
 | [security-research](https://github.com/gravion-ux/security-research) | Responsible-disclosure write-ups from my WordPress plugin security research — concept-level, sanitised, no exploit payloads. | 14 tests |
-| [taskforge](https://github.com/gravion-ux/taskforge) | TaskForge — full-stack team task manager (MERN): JWT auth, role-based access, projects, kanban boards with drag-and-drop, tasks, comments. | 14 tests |
 | [gravion-bot](https://github.com/gravion-ux/gravion-bot) | Terminal-first bot project with a separate web command deck: a TypeScript API server for bot sessions, commands and files, plus a small Python web shell that exposes help, status and pet commands in the browser. | 8 tests |
-| [xerj-ipv6-rate-limit-fix](https://github.com/gravion-ux/xerj-ipv6-rate-limit-fix) | A contribution to xerj-org/xerj fixing the Corpus Hub rate limiter to bucket compressed IPv6 addresses by their /64. Merged upstream as xerj-org/xerj#2872 on 2026-11-17. | 4 tests |
 ---
 
 ## Services
@@ -208,11 +208,11 @@ MIT. See [LICENSE](LICENSE).
 Public researcher profiles, with the figures the platforms themselves displayed on the date they
 were read - leaderboards move every day, so each one is published with its date:
 
-- [Patchstack](https://patchstack.com/database/researchers/66967096-f18e-4c17-8a48-a739fb8c9c14) — rank #159 with 3.71 XP on 28 Nov 2026, and one report on the public researcher profile.
+- [Patchstack](https://patchstack.com/database/researchers/66967096-f18e-4c17-8a48-a739fb8c9c14) — rank #146 with 3.71 XP on 17 Dec 2026, and one report on the public researcher profile.
 - [Events Manager Security Hunt](https://wp-events-plugin.com/security/) — rank #13 with 2 points and 1 confirmed Medium finding on 30 Nov 2026; earned 3 months of Events Manager Pro license time.
 - [HackerOne](https://hackerone.com/gravion-ux) — researcher profile under the `gravion-ux` handle.
 - [Intigriti](https://app.intigriti.com/profile/bugbountypkt143) — researcher profile under the `bugbountypkt143` handle, with one submission on the public profile.
-- [YesWeHack](https://yeswehack.com/hunters/bugbountypkt143) — hunter rank 9273 with 99 points and 7 reports on 27 Nov 2026.
+- [YesWeHack](https://yeswehack.com/hunters/bugbountypkt143) — 7 reports and 99 points.
 
 The Booking Activities plugin credited Priyanshu Kumar Thakur by name in its [1.19.9 changelog](https://wordpress.org/plugins/booking-activities/#developers) for a security fix released on 27 Nov 2026. BA Book Everything credited Priyanshu Kumar Thakur by name in its [1.8.39 changelog](https://wordpress.org/plugins/ba-book-everything/#developers) for a reported security issue that allowed manual order confirmation to be skipped for orders with zero amount. WebToffee credited Priyanshu Kumar Thakur by name for two reported security issues fixed in [WP Migration Duplicator 1.6.3](https://wordpress.org/plugins/wp-migration-duplicator/#developers). [XLTab](https://wordpress.org/plugins/xl-tab/#developers) confirmed and fixed a reported security issue with credit to Priyanshu Kumar Thakur. Realtyna confirmed and fixed a reported IDOR issue in [WPL Real Estate Listing 5.6.2](https://wordpress.org/plugins/real-estate-listing-realtyna-wpl/#developers) and paid a $20 reward for the responsible disclosure. ElementsKit credited Priyanshu Kumar Thakur by name in its [4.5.0 changelog](https://wordpress.org/plugins/elementskit-lite/#developers) for a reported Mega Menu content-disclosure security issue fixed on 13 Dec 2026. WPFactory credited Priyanshu Kumar Thakur by name in the [Amount Left for Free Shipping for WooCommerce 3.0.2 changelog](https://wordpress.org/plugins/amount-left-free-shipping-woocommerce/#developers) for the responsible security disclosure behind the live-refresh request-validation fix released on 15 Dec 2026. WP Sunshine credited Priyanshu Kumar Thakur by name in the [Confetti 2.0.4 changelog](https://wordpress.org/plugins/confetti/#developers) for a reported missing-authorization/CSRF security issue fixed in Dec 2026. WPClever credited Priyanshu Kumar Thakur by name in the [WPC Smart Wishlist 6.3.1 changelog](https://wordpress.org/plugins/woo-smart-wishlist/#developers) for the reported unauthenticated legacy guest wishlist takeover issue fixed on 16 Dec 2026. YayCommerce credited Priyanshu Kumar Thakur in the [cf7-multi-step 2.9.3 changelog](https://wordpress.org/plugins/cf7-multi-step/#developers) for responsibly reporting the security issue that allowed changing or deleting other visitors' saved steps. i13 Web Solution credited Priyanshu Kumar Thakur by name in the [Mass Email To Users 1.2.1 changelog](https://wordpress.org/plugins/mass-email-to-users/#developers) for a reported security issue. Iptanus credited Priyanshu Kumar Thakur by name in the [File Upload 5.3.6 changelog](https://wordpress.org/plugins/wp-file-upload/#developers) for a reported security issue where the upload notification email exposed FTP credentials in the file path. WPRio credited Priyanshu Kumar Thakur by name in the [RioVizual 3.1.1 changelog](https://wordpress.org/plugins/riovizual/#developers) for a reported authenticated (Contributor+) stored SSRF issue via the admin preview. SureMembers credited Priyanshu Kumar Thakur by name in the [1.4.6 changelog](https://wordpress.org/plugins/suremembers-core/#developers) for a reported security issue fixed on 18 Dec 2026.
 
