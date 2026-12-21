@@ -29,6 +29,20 @@ modern applications. I contribute bug fixes upstream to the projects I use.
 
 ---
 
+## Flagship three — start here
+
+The three builds hiring teams ask about first: an LLM gateway, a retrieval
+pipeline, and agents you can trust. Everything else in this portfolio sits
+behind them.
+
+| Flagship | Hiring angle | Proof |
+| --- | --- | --- |
+| [gravion-ai](https://github.com/gravion-ux/gravion-ai) — **LLM gateway / platform** | One modular platform routing across 19 specialist models and 15 modules (chat, coder, cyber, retrieval, document-QA, agentic and more), bring-your-own-key or fully local, with a signed-licensing core. | Live demo, catalog counted from stored weights, CI-tested |
+| [agent-skills](https://github.com/gravion-ux/agent-skills) — **retrieval pipeline** | Deterministic BM25 retrieval over 1,224 agent skills in 42 domains: weighted-field ranking, no network or model calls, same query always returns the same ranking — the retrieval half of RAG, built to be auditable instead of approximate. | Zero-dependency package, `agentskills route` CLI, CI-tested |
+| [gravionbot](https://github.com/gravion-ux/gravionbot) — **agents you can trust** | Safety-first GitHub automation running across my own 68 repositories: two-pass PR review with file/line evidence, deterministic security scan, duplicate guards and honest overflow reporting — an agent whose every claim can be checked. | 361 tests, 52-case benchmark at precision/recall 1.0 on the fixture, CI-tested |
+
+---
+
 ## The numbers, and where they come from
 
 | Claim | Value | Source |
