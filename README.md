@@ -58,6 +58,7 @@ behind them.
 | Web applications reviewed | 15,500+ | Deduplicated research registries across ecommerce, SaaS and goodwill-disclosure hunts, recomputed 2026-12-21 (15,596 unique sites) |
 | WordPress plugin versions tested | 23,700+ | Local-lab target registry across three WordPress labs, recomputed 2026-12-21 (23,788 plugin target+version checks, no repeats) |
 | Verified vulnerability findings | 110+ | Lab-reproduced findings held for responsible disclosure, audited 2026-12-21 (111 unique plugins with lab-verified drafts) |
+| PortSwigger Web Security Academy labs | 66 of 279 solved (23%) | Academy dashboard verified 21 Dec 2026; XSS (30/30), CSRF (11/11) and Clickjacking (5/5) tracks complete; BSCP exam candidate |
 Nothing on this site is estimated. The inventory is regenerated from the live GitHub
 API by `tools/refresh_projects.py`, and the test counts come from
 `tools/verified-tests.json`, which records the exact command used for each count.
@@ -239,5 +240,6 @@ runnable artifact with tests in CI, not a claim:
 - **Offensive Security** — [responsible-disclosure case studies](https://github.com/gravion-ux/security-research): lab-verified WordPress findings, including the Booking Activities 1.19.9 credited fix, two WebToffee-confirmed findings, and the BA Book Everything 1.8.39 credited fix.
 - **AI & Agent Security** — [llm-redteam-kit benchmark](https://github.com/gravion-ux/llm-redteam-kit/blob/main/docs/benchmark.md): measured 26-probe offline run (57.7% pass rate), re-verified by a regression test.
 - **Engineering** — [rulebench coverage example](https://github.com/gravion-ux/rulebench/blob/main/docs/coverage-example.md): measured ATT&CK coverage of 3/4 techniques (75.0%) from the Sigma conformance harness.
+- **Hands-on lab training** — PortSwigger Web Security Academy: 66 of 279 labs solved (23%, dashboard verified 21 Dec 2026), with the XSS (30/30), CSRF (11/11) and Clickjacking (5/5) tracks complete. BSCP exam candidate.
 
 
