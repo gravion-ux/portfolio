@@ -33,7 +33,7 @@ modern applications. I contribute bug fixes upstream to the projects I use.
 
 | Claim | Value | Source |
 | --- | --- | --- |
-| Authored open-source projects | 66 | 83 public repositories live on GitHub (68 authored, 15 forks), verified 21 Dec 2026; test counts below cover the 64 measured projects |
+| Authored open-source projects | 66 | 68 authored repositories live on GitHub (contribution forks excluded from the count), verified 21 Dec 2026; test counts below cover the 64 measured projects |
 | Test cases across 64 projects | 8,086 passing, 0 failing (64 projects; CI-measured 6 Dec 2026, pycspcage 686 tests run locally 17 Dec 2026, 8 newest flagships CI-measured 18 Dec 2026) | Each repository's latest successful CI run on its default branch, parsed from CI logs on 2026-12-06, plus pycspcage's 686-test suite run locally on 2026-12-17 and the 8 newest flagships' CI logs parsed on 2026-12-18; all 64 repositories ship a suite |
 | The five flagship builds | 1,887 + 90 + 46 + 58 + 38 = 2,119 tests | `gravion-ai`, `wp-cve-hunter`, `llm-redteam-kit`, `mcp-shield`, `jwt-auditor` |
 | MIT licensed | 66 of 66 projects | GitHub licence detection plus a byte-for-byte comparison with the canonical MIT text on every project repository, re-checked 2026-11-28; `security-research` and `gravion-bot` received MIT licences on 2026-11-27; pycspcage MIT confirmed via GitHub licence detection on 2026-12-17; gravion-web MIT licence confirmed via GitHub licence detection on 2026-12-21 |
