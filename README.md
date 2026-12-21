@@ -23,7 +23,7 @@ authentication and session-handling weaknesses, injection, and unsafe business l
 then writing reports that engineers can act on.
 
 Alongside that, I build and maintain **open-source tooling** — 66 published
-projects, 65 of them MIT licensed — covering vulnerability triage, detection-rule
+projects, 66 of them MIT licensed — covering vulnerability triage, detection-rule
 conformance, engagement evidence, and auditing for the AI systems that ship beside
 modern applications. I contribute bug fixes upstream to the projects I use.
 
