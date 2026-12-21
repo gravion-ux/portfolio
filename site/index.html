@@ -76,31 +76,31 @@
 
     <ul class="stats reveal" aria-label="Key numbers">
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="66">0</span></span>
-        <span class="stat-label">open-source projects published</span>
+        <span class="stat-value"><span class="count" data-count="68">68</span></span>
+        <span class="stat-label">authored open-source projects published</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="8086">0</span></span>
+        <span class="stat-value"><span class="count" data-count="8086">8,086</span></span>
         <span class="stat-label">automated tests, measured by running them</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="15500">0</span>+</span>
+        <span class="stat-value"><span class="count" data-count="15500">15,500</span>+</span>
         <span class="stat-label">web applications reviewed in security research</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="23700">0</span>+</span>
+        <span class="stat-value"><span class="count" data-count="23700">23,700</span>+</span>
         <span class="stat-label">WordPress plugin versions tested in local labs</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="110">0</span>+</span>
+        <span class="stat-value"><span class="count" data-count="110">110</span>+</span>
         <span class="stat-label">verified vulnerability findings, lab-reproduced</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="18">0</span></span>
+        <span class="stat-value"><span class="count" data-count="18">18</span></span>
         <span class="stat-label">vendor changelog credits, each linked to its public changelog</span>
       </li>
       <li class="stat glass">
-        <span class="stat-value"><span class="count" data-count="66">0</span></span>
+        <span class="stat-value"><span class="count" data-count="66">66</span></span>
         <span class="stat-label">PortSwigger Web Security Academy labs solved — XSS, CSRF and Clickjacking tracks complete; BSCP candidate</span>
       </li>
     </ul>
@@ -787,14 +787,19 @@ proof_not_promises</pre>
   <div class="wrap">
     <p class="section-tag reveal">// demos — working proof</p>
     <h2 class="section-title reveal">Built, measured, <span class="accent">shown</span></h2>
-    <p class="section-lede reveal">Three working builds by Priyanshu Kumar Thakur, each with the number that was actually measured — not a roadmap slide.</p>
+    <p class="section-lede reveal">Security proof first: the validation lab and LLM-security tooling that produce the credits above, then the client demos. Every number shown was actually measured — not a roadmap slide.</p>
     <ul class="flagship-grid">
       <li class="flag-card glass tilt reveal" data-tilt>
-        <div class="flag-head"><span class="flag-tag">World model · research demo</span><span class="flag-tests">26/30 trials</span></div>
-        <h3>JEPA world-model demo</h3>
-        <img src="assets/jepa-world-model.gif" alt="JEPA world-model demo: imagined future trajectories fanning out from the start, the actual path, and the goal marker" loading="lazy" style="width:100%;border-radius:12px;margin:10px 0">
-        <p>A small joint-embedding predictive world model that imagines candidate moves before acting. In planning trials it reached the goal in <strong>26 of 30 runs (86.7%)</strong>, replanning at every step — measured locally, 10/10 tests passing.</p>
-        <span class="mini-meta">Planning success 86.7% · 10/10 tests</span>
+        <div class="flag-head"><span class="flag-tag">Security lab · validation proof</span><span class="flag-tests">18 vendor credits</span></div>
+        <h3>Vulnerability validation lab</h3>
+        <p>Every finding is reproduced in a controlled local lab before it is reported — dedupe-first, evidence-based, with CVSS severity and a remediation-focused write-up. That workflow has tested <strong>23,700+ WordPress plugin versions</strong>, produced <strong>110+ verified findings</strong> and earned <strong>18 public vendor changelog credits</strong>, including paid bug bounty findings.</p>
+        <span class="mini-meta">23,700+ plugin versions · 110+ verified findings · 18 credits</span>
+      </li>
+      <li class="flag-card glass tilt reveal" data-tilt>
+        <div class="flag-head"><span class="flag-tag">LLM security · red-team tooling</span><span class="flag-tests">26 probes</span></div>
+        <h3>LLM red-team &amp; MCP shield</h3>
+        <p>Open-source tooling for the AI attack surface: <strong>llm-redteam-kit</strong> runs 26 OWASP LLM Top 10 probes for prompt injection and data leakage, <strong>mcp-shield</strong> audits MCP server configs for tool-poisoning and rug-pull changes, and <strong>jwt-auditor</strong> checks tokens for alg=none, weak secrets and kid injection.</p>
+        <span class="mini-meta">llm-redteam-kit · mcp-shield · jwt-auditor · gravion-ux on GitHub</span>
       </li>
       <li class="flag-card glass tilt reveal" data-tilt>
         <div class="flag-head"><span class="flag-tag">Voice agent · multilingual</span><span class="flag-tests">₹2/min · 7-day free pilot</span></div>
@@ -870,7 +875,7 @@ proof_not_promises</pre>
       <li><a class="social-card glass tilt" data-tilt href="mailto:priyanshukumarthakur937@gmail.com"><span class="social-name">Email</span><span class="social-handle">priyanshukumarthakur937@gmail.com</span></a></li>
     </ul>
     <p class="services-note reveal">Bug bounty research: HackerOne under <strong>gravion-ux</strong> and YesWeHack under <strong>bugbountypkt143</strong>; WordPress research through Patchstack. Reports are lab-verified and deduped before submission.</p>
-    <p class="reveal"><a class="btn btn-ghost" href="assets/Priyanshu_Kumar_Thakur_Resume_v14.pdf" download>Download résumé (PDF)</a></p>
+    <p class="reveal"><a class="btn btn-ghost" href="assets/Priyanshu_Kumar_Thakur_Resume_v15.pdf" download>Download résumé (PDF)</a></p>
     <div class="enquiry-note glass reveal">
       <h3>Make the first message count</h3>
       <p>It saves a round trip if your enquiry covers: <strong>what you need</strong> (assessment, review or build), <strong>the target</strong> (app/API and rough size, or the repo/PRs), <strong>authorisation</strong> (that you own the targets or may test them — testing never starts before that exists), and <strong>your deadline</strong>.</p>
