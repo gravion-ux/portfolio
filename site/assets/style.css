@@ -359,6 +359,17 @@ html{scrollbar-width:thin;scrollbar-color:#26262b var(--bg)}
 .service-deliverable{margin-top:auto !important;padding-top:14px;border-top:1px dashed rgba(255,255,255,.12);font-size:.9rem !important}
 .services-note{color:var(--muted);margin-top:30px;max-width:760px}
 
+/* ---------- reviews ---------- */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review-card{padding:28px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.review-card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),transparent)}
+.review-stars{color:#ffb02e;letter-spacing:.25em;margin:0;font-size:1rem;text-shadow:0 0 14px rgba(255,176,46,.35)}
+.review-text{color:var(--text);margin:0;font-size:1rem;line-height:1.65}
+.review-meta{margin-top:auto;color:var(--muted);font-size:.9rem;display:flex;align-items:center;gap:10px}
+.review-meta img{width:34px;height:34px;border-radius:50%;border:1px solid var(--border-soft)}
+.review-meta a{color:var(--accent-bright);font-weight:600}
+.review-date{color:var(--muted-2);font-family:var(--font-mono);font-size:.8rem}
+
 /* ---------- contact ---------- */
 .social-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 26px;padding:0}
 .social-card{padding:22px 26px;display:flex;flex-direction:column;gap:3px;color:var(--text)}
@@ -382,7 +393,7 @@ html{scrollbar-width:thin;scrollbar-color:#26262b var(--bg)}
 @media (max-width:1020px){
   .stats{grid-template-columns:1fr 1fr}
   .mini-grid{grid-template-columns:1fr 1fr}
-  .services-grid{grid-template-columns:1fr}
+  .services-grid,.reviews-grid{grid-template-columns:1fr}
   .service-card{max-width:640px}
   .support-grid{grid-template-columns:1fr}
   .pay-card{max-width:640px}

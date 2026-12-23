@@ -469,3 +469,30 @@
   pass.addEventListener("dblclick", function () { springBack(); });
   pass.addEventListener("dragstart", function (e) { e.preventDefault(); });
 })();
+
+/* ---------- live reviews from GitHub ---------- */
+(function () {
+  var grid = document.getElementById("reviewsGrid");
+  if (!grid || !window.fetch) return;
+  function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+  fetch("https://api.github.com/repos/gravion-ux/gravion-ux/issues/6/comments?per_page=30")
+    .then(function(r){ return r.ok ? r.json() : []; })
+    .then(function(list){
+      var reviews = (list || []).filter(function(c){
+        return c.user && c.user.login !== "gravion-ux" && c.user.type !== "Bot" &&
+          (c.body || "").indexOf("gravion-review-reply") === -1;
+      }).slice(-6).reverse();
+      if (!reviews.length) return;
+      grid.innerHTML = reviews.map(function(c){
+        var text = (c.body || "").replace(/[#>*_`]/g,"").trim();
+        if (text.length > 280) text = text.slice(0,277) + "…";
+        var date = new Date(c.created_at).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+        return '<article class="review-card glass reveal in">' +
+          '<p class="review-stars" aria-hidden="true">★★★★★</p>' +
+          '<p class="review-text">“' + esc(text) + '”</p>' +
+          '<p class="review-meta"><img src="' + esc(c.user.avatar_url) + '" alt="" loading="lazy">' +
+          '<a href="' + esc(c.user.html_url) + '" rel="noopener noreferrer">@' + esc(c.user.login) + '</a>' +
+          '<span class="review-date">' + date + '</span></p></article>';
+      }).join("");
+    }).catch(function(){});
+})();
