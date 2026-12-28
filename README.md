@@ -23,7 +23,7 @@ authentication and session-handling weaknesses, injection, and unsafe business l
 then writing reports that engineers can act on.
 
 Alongside that, I build and maintain **open-source tooling** — 69 authored
-projects, 66 of them MIT licensed — covering vulnerability triage, detection-rule
+projects, 68 of them MIT licensed — covering vulnerability triage, detection-rule
 conformance, engagement evidence, and auditing for the AI systems that ship beside
 modern applications. I contribute bug fixes upstream to the projects I use.
 
@@ -47,10 +47,10 @@ behind them.
 
 | Claim | Value | Source |
 | --- | --- | --- |
-| Authored open-source projects | 69 | 69 authored repositories live on GitHub (contribution forks excluded from the count), verified 24 Dec 2026; test counts below cover the 64 measured projects |
+| Authored open-source projects | 69 | 69 authored repositories live on GitHub (contribution forks excluded from the count), verified 29 Dec 2026; test counts below cover the 64 measured projects |
 | Test cases across 64 projects | 8,086 passing, 0 failing (64 projects; CI-measured 6 Dec 2026, pycspcage 686 tests run locally 17 Dec 2026, 8 newest flagships CI-measured 18 Dec 2026) | Each repository's latest successful CI run on its default branch, parsed from CI logs on 2026-12-06, plus pycspcage's 686-test suite run locally on 2026-12-17 and the 8 newest flagships' CI logs parsed on 2026-12-18; all 64 repositories ship a suite |
 | The five flagship builds | 1,887 + 90 + 46 + 58 + 38 = 2,119 tests | `gravion-ai`, `wp-cve-hunter`, `llm-redteam-kit`, `mcp-shield`, `jwt-auditor` |
-| MIT licensed | 66 of 69 projects | GitHub licence detection plus a byte-for-byte comparison with the canonical MIT text on every project repository, re-checked 2026-11-28; `security-research` and `gravion-bot` received MIT licences on 2026-11-27; pycspcage MIT confirmed via GitHub licence detection on 2026-12-17; gravion-web MIT licence confirmed via GitHub licence detection on 2026-12-21 |
+| MIT licensed | 68 of 69 projects | GitHub licence detection plus a byte-for-byte comparison with the canonical MIT text on every project repository, re-checked 2026-11-28; `security-research` and `gravion-bot` received MIT licences on 2026-11-27; pycspcage MIT confirmed via GitHub licence detection on 2026-12-17; gravion-web MIT licence confirmed via GitHub licence detection on 2026-12-21; re-checked via the GitHub API on 2026-12-29 — 68 MIT licensed, gravion-chat carries no licence |
 | Measured projects with a CI workflow | 64 of 64 measured | The `.github/workflows` directory of each repository; pycspcage workflow verified 2026-12-17 |
 | Measured projects whose own test suite runs in CI | 64 of 64 measured | Every workflow file audited on 2026-11-28, pycspcage on 2026-12-17 — each runs that repository's own suite on `push` and `pull_request` |
 | Node tools with zero runtime dependencies | 19 of 21 | `package.json` of each repository |
