@@ -55,9 +55,9 @@ behind them.
 | Measured projects whose own test suite runs in CI | 64 of 64 measured | Every workflow file audited on 2026-11-28, pycspcage on 2026-12-17 — each runs that repository's own suite on `push` and `pull_request` |
 | Node tools with zero runtime dependencies | 19 of 21 | `package.json` of each repository |
 | Python tools with zero runtime dependencies | 32 of 37 | `pyproject.toml` and `requirements.txt` of each repository |
-| Web applications reviewed | 15,500+ | Deduplicated research registries across ecommerce, SaaS and goodwill-disclosure hunts, recomputed 2026-12-21 (15,596 unique sites) |
-| WordPress plugin versions tested | 23,700+ | Local-lab target registry across three WordPress labs, recomputed 2026-12-21 (23,788 plugin target+version checks, no repeats) |
-| Verified vulnerability findings | 110+ | Lab-reproduced findings held for responsible disclosure, audited 2026-12-21 (111 unique plugins with lab-verified drafts) |
+| Web applications reviewed | 20,200+ | Deduplicated research registries across ecommerce, SaaS and goodwill-disclosure hunts, recomputed 2026-12-28 (20,245 unique sites; name-screened-only entries excluded) |
+| WordPress plugin versions tested | 32,300+ | Local-lab target registry across three WordPress labs, recomputed 2026-12-28 (32,341 plugin target+version checks, no repeats) |
+| Verified vulnerability findings | 110+ | Lab-reproduced findings held for responsible disclosure, audited 2026-12-28 (113 unique plugins with lab-verified drafts) |
 | PortSwigger Web Security Academy labs | 66 of 279 solved (23%) | Academy dashboard verified 21 Dec 2026; XSS (30/30), CSRF (11/11) and Clickjacking (5/5) tracks complete; BSCP exam candidate |
 Nothing on this site is estimated. The inventory is regenerated from the live GitHub
 API by `tools/refresh_projects.py`, and the test counts come from
