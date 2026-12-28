@@ -10,13 +10,15 @@
 
 ## Professional summary
 
-Security engineer with hands-on experience in web and API security, vulnerability
-assessment, and authorized penetration testing. Experienced in identifying real-world
-OWASP Top 10 issues including IDOR, XSS, and authentication flaws. Strong
-security-first mindset with the ability to collaborate with developers and provide
-actionable remediation guidance. Also builds and maintains dependency-light
-open-source tooling in Node.js and Python — 63 published projects, 63
-of them MIT licensed — and contributes fixes upstream to the projects I use.
+Cybersecurity Analyst at azmth Labs (joining Jan 2027). AppSec and LLM security
+researcher and bug bounty hunter with 19 vendor changelog credits, 8 public
+vendor reviews, 229 merged pull requests (93 into other maintainers'
+repositories), and 99 points on YesWeHack (rank 9788). Hands-on experience in
+web and API security, vulnerability assessment, and authorized penetration
+testing, including real-world OWASP Top 10 issues such as IDOR, XSS, and
+authentication flaws. Builder of Gravion AI. Also builds and maintains
+dependency-light open-source tooling in Node.js and Python and contributes
+fixes upstream to the projects I use.
 
 ---
 
@@ -45,15 +47,20 @@ of them MIT licensed — and contributes fixes upstream to the projects I use.
 
 ## Experience
 
-### Security engineer / independent researcher
+### Cybersecurity Analyst, azmth Labs (joining Jan 2027)
+
+- Security monitoring, vulnerability checks with written approval,
+  account/access hygiene and incident support
+
+### AppSec & LLM security researcher / bug bounty hunter
 
 - Tested real-world web applications and APIs
-- Identified and responsibly disclosed vulnerabilities
+- Identified and responsibly disclosed vulnerabilities — 19 vendor changelog
+  credits and 8 public vendor reviews
+- YesWeHack: 99 points, 8 reports, rank 9788
+- 229 merged pull requests, 93 into other maintainers' repositories
 - Provided detailed reports with impact and remediation
-- Built and published 63 security and developer tools — 63 MIT licensed —
-  with 6,015 measured tests across 63 repositories
 - Fixed the Corpus Hub IPv6 rate limiter upstream in xerj-org/xerj
-- Verified disclosure credit: BA Book Everything 1.8.39 changelog (WordPress.org) — "Reported by Priyanshu Kumar Thakur" for the zero-amount manual-confirmation fix: https://wordpress.org/plugins/ba-book-everything/#developers
 
 ---
 
@@ -117,7 +124,7 @@ of them MIT licensed — and contributes fixes upstream to the projects I use.
 
 ## Support my open-source work
 
-63 of the 63 published projects are MIT licensed and free to use. Sponsorship keeps
+My published open-source projects are MIT licensed and free to use. Sponsorship keeps
 them maintained: issue triage, test runs, dependency review, and the next
 release. It buys time on the parts nobody sees, not features for one company.
 
