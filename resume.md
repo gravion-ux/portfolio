@@ -10,10 +10,10 @@
 
 ## Professional summary
 
-Cybersecurity Analyst at azmth Labs (joining Jan 2027). AppSec and LLM security
-researcher and bug bounty hunter with 19 vendor changelog credits, 8 public
-vendor reviews, 229 merged pull requests (93 into other maintainers'
-repositories), and 99 points on YesWeHack (rank 9788). Hands-on experience in
+Cybersecurity Analyst at azmth Labs since January 2027. AppSec and LLM security
+researcher and bug bounty hunter with 20 vendor changelog credits, 9 public
+vendor reviews, 274 merged pull requests (138 into other maintainers'
+repositories), and 99 points on YesWeHack (rank 9834). Hands-on experience in
 web and API security, vulnerability assessment, and authorized penetration
 testing, including real-world OWASP Top 10 issues such as IDOR, XSS, and
 authentication flaws. Builder of Gravion AI. Also builds and maintains
@@ -47,7 +47,7 @@ fixes upstream to the projects I use.
 
 ## Experience
 
-### Cybersecurity Analyst, azmth Labs (joining Jan 2027)
+### Cybersecurity Analyst, azmth Labs (Jan 2027 — Present)
 
 - Security monitoring, vulnerability checks with written approval,
   account/access hygiene and incident support
@@ -55,10 +55,10 @@ fixes upstream to the projects I use.
 ### AppSec & LLM security researcher / bug bounty hunter
 
 - Tested real-world web applications and APIs
-- Identified and responsibly disclosed vulnerabilities — 19 vendor changelog
-  credits and 8 public vendor reviews
-- YesWeHack: 99 points, 8 reports, rank 9788
-- 229 merged pull requests, 93 into other maintainers' repositories
+- Identified and responsibly disclosed vulnerabilities — 20 vendor changelog
+  credits and 9 public vendor reviews
+- YesWeHack: 99 points, 8 reports, rank 9834
+- 274 merged pull requests, 138 into other maintainers' repositories
 - Provided detailed reports with impact and remediation
 - Fixed the Corpus Hub IPv6 rate limiter upstream in xerj-org/xerj
 
