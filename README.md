@@ -16,7 +16,7 @@
 
 ## About
 
-Priyanshu Kumar Thakur (gravion-ux) is a cybersecurity engineer, penetration tester and bug bounty hunter from Delhi NCR, India, and the builder of Gravion AI. He composes and performs music as OG Thakur.
+Priyanshu Kumar Thakur (gravion-ux) is a cybersecurity engineer, penetration tester and bug bounty hunter from Delhi NCR, India, and the builder of Gravion AI.
 
 I am a security engineer focused on web and API security, vulnerability assessment,
 and authorized penetration testing. My day-to-day work centers on **OWASP Top 10**
